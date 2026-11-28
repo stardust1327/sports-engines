@@ -4,9 +4,16 @@ college,401858311,Boston College at Miami,11.28.2026 10:52 AM,2,0:00,"Boston Col
 college,401858540,Michigan at Ohio State,11.28.2026 10:52 AM,2,0:00,"Michigan 0, Ohio State 21",Ohio State,0.9934,0.98,"Michigan 0, Ohio State 45",W
 college,401858313,NC State at North Carolina,11.28.2026 11:53 AM,4,8:24,"NC State 6, North Carolina 35",North Carolina,0.999,0.98,"NC State 6, North Carolina 35",W
 college,401869954,Louisiana Tech at Georgia Southern,11.28.2026 11:53 AM,4,8:02,"Louisiana Tech 3, Georgia Southern 34",Georgia Southern,0.999,0.98,"Louisiana Tech 3, Georgia Southern 41",W
-college,401856758,LSU at Arkansas,11.28.2026 12:53 PM,4,6:57,"LSU 25, Arkansas 10",LSU,0.9947,0.98,,
-college,401862837,Florida Atlantic at East Carolina,11.28.2026 12:53 PM,3,1:52,"Florida Atlantic 42, East Carolina 16",Florida Atlantic,0.998,0.98,,
-college,401871102,Marshall at UL Monroe,11.28.2026 12:53 PM,4,2:54,"Marshall 27, UL Monroe 17",Marshall,0.999,0.98,,
-college,401871103,Southern Miss at Old Dominion,11.28.2026 12:53 PM,4,7:01,"Southern Miss 27, Old Dominion 10",Southern Miss,0.9985,0.98,,
+college,401856758,LSU at Arkansas,11.28.2026 12:53 PM,4,6:57,"LSU 25, Arkansas 10",LSU,0.9947,0.98,"LSU 25, Arkansas 10",W
+college,401862837,Florida Atlantic at East Carolina,11.28.2026 12:53 PM,3,1:52,"Florida Atlantic 42, East Carolina 16",Florida Atlantic,0.998,0.98,"Florida Atlantic 42, East Carolina 16",W
+college,401871102,Marshall at UL Monroe,11.28.2026 12:53 PM,4,2:54,"Marshall 27, UL Monroe 17",Marshall,0.999,0.98,"Marshall 27, UL Monroe 17",W
+college,401871103,Southern Miss at Old Dominion,11.28.2026 12:53 PM,4,7:01,"Southern Miss 27, Old Dominion 10",Southern Miss,0.9985,0.98,"Southern Miss 27, Old Dominion 10",W
 college,401871083,New Mexico State at Middle Tennessee,11.28.2026 12:53 PM,2,0:00,"New Mexico State 14, Middle Tennessee 35",Middle Tennessee,0.9809,0.98,,
 college,401856760,Georgia Tech at Georgia,11.28.2026 12:53 PM,1,10:25,"Georgia Tech 0, Georgia 0",Georgia,0.9846,0.98,,
+college,401856875,UCF at Colorado,11.28.2026 1:52 PM,4,11:30,"UCF 14, Colorado 45",Colorado,0.9989,0.98,,
+college,401856878,Kansas State at Iowa State,11.28.2026 1:52 PM,4,6:54,"Kansas State 13, Iowa State 38",Iowa State,0.999,0.98,,
+college,401862841,Army at Rice,11.28.2026 1:52 PM,4,3:44,"Army 35, Rice 17",Army,0.999,0.98,,
+college,401869947,Coastal Carolina at James Madison,11.28.2026 1:52 PM,4,7:53,"Coastal Carolina 10, James Madison 59",James Madison,0.999,0.98,,
+college,401871063,Liberty at Missouri State,11.28.2026 1:52 PM,4,12:29,"Liberty 45, Missouri State 29",Liberty,0.9935,0.98,,
+college,401871082,Sam Houston at Florida International,11.28.2026 1:52 PM,4,9:25,"Sam Houston 10, Florida International 28",Florida International,0.9973,0.98,,
+college,401858543,USC at UCLA,11.28.2026 1:52 PM,2,3:37,"USC 28, UCLA 3",USC,0.9837,0.98,,
