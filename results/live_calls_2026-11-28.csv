@@ -1,6 +1,12 @@
 sport,game_id,matchup,called_at_pt,period,clock,score,call,win_chance,threshold,final,result
-college,401858314,Notre Dame at Syracuse,11.28.2026 10:52 AM,2,0:00,"Notre Dame 35, Syracuse 10",Notre Dame,0.9987,0.98,,
-college,401858311,Boston College at Miami,11.28.2026 10:52 AM,2,0:00,"Boston College 3, Miami 28",Miami,0.999,0.98,,
-college,401858540,Michigan at Ohio State,11.28.2026 10:52 AM,2,0:00,"Michigan 0, Ohio State 21",Ohio State,0.9934,0.98,,
-college,401858313,NC State at North Carolina,11.28.2026 11:53 AM,4,8:24,"NC State 6, North Carolina 35",North Carolina,0.999,0.98,,
-college,401869954,Louisiana Tech at Georgia Southern,11.28.2026 11:53 AM,4,8:02,"Louisiana Tech 3, Georgia Southern 34",Georgia Southern,0.999,0.98,,
+college,401858314,Notre Dame at Syracuse,11.28.2026 10:52 AM,2,0:00,"Notre Dame 35, Syracuse 10",Notre Dame,0.9987,0.98,"Notre Dame 52, Syracuse 17",W
+college,401858311,Boston College at Miami,11.28.2026 10:52 AM,2,0:00,"Boston College 3, Miami 28",Miami,0.999,0.98,"Boston College 11, Miami 45",W
+college,401858540,Michigan at Ohio State,11.28.2026 10:52 AM,2,0:00,"Michigan 0, Ohio State 21",Ohio State,0.9934,0.98,"Michigan 0, Ohio State 45",W
+college,401858313,NC State at North Carolina,11.28.2026 11:53 AM,4,8:24,"NC State 6, North Carolina 35",North Carolina,0.999,0.98,"NC State 6, North Carolina 35",W
+college,401869954,Louisiana Tech at Georgia Southern,11.28.2026 11:53 AM,4,8:02,"Louisiana Tech 3, Georgia Southern 34",Georgia Southern,0.999,0.98,"Louisiana Tech 3, Georgia Southern 41",W
+college,401856758,LSU at Arkansas,11.28.2026 12:53 PM,4,6:57,"LSU 25, Arkansas 10",LSU,0.9947,0.98,,
+college,401862837,Florida Atlantic at East Carolina,11.28.2026 12:53 PM,3,1:52,"Florida Atlantic 42, East Carolina 16",Florida Atlantic,0.998,0.98,,
+college,401871102,Marshall at UL Monroe,11.28.2026 12:53 PM,4,2:54,"Marshall 27, UL Monroe 17",Marshall,0.999,0.98,,
+college,401871103,Southern Miss at Old Dominion,11.28.2026 12:53 PM,4,7:01,"Southern Miss 27, Old Dominion 10",Southern Miss,0.9985,0.98,,
+college,401871083,New Mexico State at Middle Tennessee,11.28.2026 12:53 PM,2,0:00,"New Mexico State 14, Middle Tennessee 35",Middle Tennessee,0.9809,0.98,,
+college,401856760,Georgia Tech at Georgia,11.28.2026 12:53 PM,1,10:25,"Georgia Tech 0, Georgia 0",Georgia,0.9846,0.98,,
