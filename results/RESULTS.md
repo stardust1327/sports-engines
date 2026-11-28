@@ -3679,6 +3679,116 @@ for Nebraska-Iowa and Minnesota-Wisconsin. The Friday games kick off at 10 AM
 Phoenix, before the Friday lock: their final check falls to whichever check-in
 runs Friday morning, or the owner can ask for one.
 
+## College football Saturday 2026-11-28 (check-in D, engine and framework)
+
+Check-in D, Saturday 2026-11-28, about 6:40-7:10 AM Pacific (fresh session,
+full cache downloaded). Engine first run straight into `results/`
+(`cfb_2026-11-28_picks.csv`, `_qbs.csv`); framework first run straight into
+`results/` (`prompt_cfb_2026-11-28_picks.csv`; it used each team's last
+starter, which matches every picked team below). QB check: all 68 flagged teams
+plus injury news for every team in the 53 games, news through Saturday morning.
+No-picks applied to both with `set_nopick.py`. Splits in bold.
+
+**Midweek graded (11-24 to 11-27): engine 4-1, framework 3-2.** Tuesday and
+Thursday (3 games) were all no-picks. Friday: Iowa 31-7 over Nebraska (engine
+W, framework L), UTSA 28-22 over Tulsa (engine W, framework L), Buffalo 17-9 at
+Akron (engine L, framework W), Toledo 34-31 at Ohio (both W), Florida 26-10 at
+Florida State (both W). The 8 Friday no-picks are off the record in the PDF.
+
+| Game (Phoenix kickoff) | Engine (official) | Framework |
+|---|---|---|
+| Boston College at Miami (10:00 AM) | Miami 93% | Miami 87% (Miami 38 - Boston College 19) |
+| Louisville at Kentucky (10:00 AM) | Louisville 65% | Louisville 76% (Louisville 35 - Kentucky 23) |
+| Navy at Charlotte (10:00 AM) | Navy 90% | Navy 68% (Navy 33 - Charlotte 26) |
+| Central Michigan at Ball State (10:00 AM) | **Ball State 50%** | **Central Michigan 51% (Central Michigan 29 - Ball State 28)** |
+| Louisiana Tech at Georgia Southern (10:00 AM) | Georgia Southern 56% | Georgia Southern 57% (Georgia Southern 27 - Louisiana Tech 24) |
+| LSU at Arkansas (10:45 AM) | LSU 87% | LSU 88% (LSU 33 - Arkansas 13) |
+| UCF at Colorado (12:00 PM) | Colorado 61% | Colorado 58% (Colorado 27 - UCF 24) |
+| Army at Rice (12:00 PM) | **Rice 50%** | **Army 52% (Army 32 - Rice 31)** |
+| Coastal Carolina at James Madison (12:00 PM) | James Madison 87% | James Madison 83% (James Madison 34 - Coastal Carolina 18) |
+| Liberty at Missouri State (12:00 PM) | Liberty 86% | Liberty 80% (Liberty 33 - Missouri State 19) |
+| New Mexico State at Middle Tennessee (12:00 PM) | **Middle Tennessee 51%** | **New Mexico State 58% (New Mexico State 28 - Middle Tennessee 25)** |
+| Virginia at Virginia Tech (1:00 PM) | Virginia Tech 53% | Virginia Tech 56% (Virginia Tech 28 - Virginia 26) |
+| Troy at Arkansas State (1:00 PM) | **Arkansas State 54%** | **Troy 52% (Troy 27 - Arkansas State 26)** |
+| Duke at Wake Forest (1:30 PM) | Wake Forest 89% | Wake Forest 80% (Wake Forest 36 - Duke 22) |
+| Cincinnati at BYU (1:30 PM) | BYU 87% | BYU 81% (BYU 36 - Cincinnati 22) |
+| SMU at Stanford (1:30 PM) | SMU 73% | SMU 68% (SMU 33 - Stanford 25) |
+| Penn State at Maryland (1:30 PM) | Penn State 54% | Penn State 57% (Penn State 28 - Maryland 25) |
+| Jacksonville State at Delaware (1:30 PM) | **Delaware 55%** | **Jacksonville State 52% (Jacksonville State 30 - Delaware 29)** |
+| Oklahoma at Missouri (2:15 PM) | Missouri 50% | Missouri 58% (Missouri 25 - Oklahoma 22) |
+| Boise State at Colorado State (4:00 PM) | Boise State 87% | Boise State 84% (Boise State 44 - Colorado State 28) |
+| Kansas at Oklahoma State (4:15 PM) | Oklahoma State 67% | Oklahoma State 62% (Oklahoma State 30 - Kansas 25) |
+| Washington at Oregon (5:30 PM) | Oregon 77% | Oregon 63% (Oregon 28 - Washington 23) |
+| Nevada at UNLV (7:00 PM) | UNLV 58% | UNLV 61% (UNLV 26 - Nevada 22) |
+| Texas State at Utah State (7:30 PM) | Texas State 70% | Texas State 64% (Texas State 30 - Utah State 24) |
+
+24 picks in both models, 29 no-picks. Splits (5): Ball State/Central
+Michigan, Rice/Army, Middle Tennessee/New Mexico State, Arkansas State/Troy,
+Delaware/Jacksonville State (engine first); all are engine picks under 60%
+(pass). Engine 70%+ (act on): Miami 93%, Navy 90%, Wake Forest 89%, LSU 87%,
+James Madison 87%, BYU 87%, Boise State 87%, Liberty 86%, Oregon 77%, SMU 73%.
+
+No pick (both; full reasons in both picks files and the PDF):
+- Notre Dame at Syracuse (10:00 AM): Steve Angeli (shoulder) ruled out vs Notre Dame by Fran Brown; Malachi Nelson makes his 3rd start as the fill-in (Yahoo Sports, Nov 23; Daily Orange); regular starter out
+- Michigan at Ohio State (10:00 AM): Julian Sayin (fractured throwing elbow, Oct 17) listed out, 5th straight missed game (Eleven Warriors availability report, Nov 25); Luke Fahey the fill-in; regular starter out. Michigan: Bryce Underwood (hamstring) questionable, expected to play 'barring a setback' (Thamel via ClickOnDetroit, Nov 26); not confirmed
+- NC State at North Carolina (10:00 AM): Billy Edwards Jr. (injury, Nov 14) questionable on the ACC availability report (RotoWire, Nov 26); Belichick left the starter open (Chatham Journal, Nov 25); Travis Burgess starts if he can't; starter not confirmed
+- UConn at Wyoming (10:00 AM): Tyler Hughes (fractured right forearm) missed 2 straight, doubtful vs UConn; Landon Sims the fill-in (Athlon; Samuel Burkett, Nov 26); regular starter out
+- Illinois at Northwestern (10:30 AM): Katin Houser (throwing hand, Nov 21) ruled out on the Big Ten availability report; Carson Boyd expected to start (News-Gazette, Nov 27); regular starter out. Northwestern: Aidan Chiles (upper body) out a 4th straight game, Nicco Marchiol the fill-in (Yahoo, Nov 26); regular starter out
+- Florida Atlantic at East Carolina (11:00 AM): Mitch Griffis (concussion, out since Nov 14) questionable this week (RotoWire, Nov 23); Emory Williams expected to start as the fill-in; starter not confirmed
+- Kennesaw State at Western Kentucky (11:00 AM): Rickie Collins (undisclosed, hurt Nov 7) has missed 3 games and is questionable again; Landon Varnes the expected fill-in (RotoWire, Nov 21; cfbanalytics tracker); regular starter out or not confirmed
+- Marshall at UL Monroe (11:00 AM): QB changed last game (Austin Carlisle started over Aidan Armenta, who started the 7 before; Armenta not injured); no coach statement naming a starter, split expected to continue (RotoWire; WV MetroNews, Nov 28); starter not named
+- Southern Miss at Old Dominion (11:00 AM): Ricky Rahne has not named a starter between Jaxon Potter (last 4 starts) and Quinn Henicle (WTKR, Nov 17); they split snaps vs UConn; Henicle probable on the Sun Belt report (RotoWire, Nov 25); starter not confirmed
+- Kansas State at Iowa State (12:00 PM): Avery Johnson (lower leg, Oct 17) still out; fill-in Dillon Duff questionable on the Big 12 availability report (RotoWire, Nov 25), 'day-to-day' per Collin Klein (Nov 27); regular starter out, fill-in not confirmed
+- Louisiana at Georgia State (12:00 PM): Cameran Brown (undisclosed, Oct 24) has missed 4 straight, questionable on the Sun Belt availability report (RotoWire, Nov 25); Ayden Pereira the fill-in; regular starter out or not confirmed
+- Sam Houston at Florida International (12:00 PM): Landyn Locke (leg injury) off the depth chart; Mason Holtzclaw named to start vs FIU (Fobbs Talks Ball, Nov 27); regular starter out
+- South Carolina at Clemson (1:00 PM): Tait Reynolds (knee, Nov 14) out for the season and Christopher Vizzina (concussion) out (Swinney; Yahoo, Nov 23); Trent Pearman the fill-in; regular starter out
+- Georgia Tech at Georgia (1:30 PM): Alberto Mendoza a game-time decision per Brent Key; Grady Adamson (collarbone) out; Graham Knowles the alternative (SI; AP, Nov 24); starter not confirmed
+- USC at UCLA (1:30 PM): Ty Dieffenbach (hip) questionable on the Big Ten availability report (Yahoo, Nov 27); Madden Iamaleava took first-team reps; Nico Iamaleava out for the season; starter not confirmed
+- Tulane at South Florida (1:30 PM): Michael Van Buren Jr. (undisclosed, Oct 31) ruled out Nov 6 and 12, no news of a return (RotoWire); Luke Kromenhoek 'probably' starts as the fill-in (Yahoo, Nov 25); regular starter out or not confirmed
+- UTEP at Northern Illinois (1:30 PM): EJ Colson Jr. (opening starter, undisclosed injury) out on the Mountain West availability report (RotoWire, Nov 26); Raymond Moore III starts while Colson is hurt (RotoWire, Nov 17); regular starter out
+- Massachusetts at Bowling Green (1:30 PM): Pop Watson III (ankle) won't play, 'We'll obviously start Logan' (Joe Harasymiak; Daily Hampshire Gazette, Nov 25); regular starter out. Bowling Green: Jay Kastantin (undisclosed) out the last 2 games (RotoWire, Nov 20), status 'still unclear' (Athlon); Austin Novosad the fill-in; not confirmed
+- UAB at North Texas (2:00 PM): Tayven Jackson (shoulder fractures, Nov 14) out or doubtful; fill-in Chris Jimerson Jr. (knee) out for the year; no starter named, WR James Tyre expected at QB (Denton Record-Chronicle, Nov 26); regular starter out
+- Michigan State at Rutgers (2:15 PM): Alessio Milivojevic (left arm) out a 2nd straight game, Cam Fancher questionable; Kayd Coffman in line to start (MLive/Lansing State Journal via ByteWire, Nov 28); regular starter out. Rutgers: Dylan Lonergan probable, AJ Surace questionable, starter not confirmed (RotoWire, Nov 25)
+- San Diego State at Washington State (4:30 PM): QB changed: Stone Saunders has started since Jayden Denegal's ankle injury (Oct 17); Lewis called it day-to-day (SI, Nov 10); Saunders reported to keep the job (Idaho Press, Nov 18), not announced by the team; starter not confirmed
+- Tennessee at Vanderbilt (5:00 PM): QB changed last game (Faizon Brandon started vs LSU for the injured George MacIntyre); MacIntyre off the SEC availability report and reported to start (On3 via Saturday Down South, Nov 27), not announced by the team; starter not confirmed
+- Purdue at Indiana (5:00 PM): QB changed (Grant Wilson started the last 2); Josh Hoover, off the injury report, reported to start by ESPN's Pete Thamel (Athlon, Nov 28), Cignetti has not named a starter publicly; starter not confirmed
+- Auburn at Alabama (5:30 PM): Byrum Brown (undisclosed, missed last game) upgraded to probable and expected to start (On3's Pete Nakos; Yahoo, Nov 28); final SEC report due by 5 PM CT; Tristan Ti'a started last game; starter not confirmed
+- Pittsburgh at California (5:30 PM): Mason Heintschel (torn ACL) out for the season (247Sports, Nov 12); Holden Geriner starts 'if healthy', else Corey Dailey (SI; TribLive, Nov 27); regular starter out
+- Arizona State at Arizona (7:00 PM): Mikey Keene (knee) out; Jake Fette starts in his place for a 5th straight game (Arizona Daily Star, Nov 24); regular starter out
+- Baylor at Houston (7:30 PM): Conner Weigman (throwing shoulder, missed the West Virginia game) upgraded to probable; final availability report 90 minutes before kickoff (Houston Chronicle via Yahoo, Nov 28); Keisean Henderson started last game; starter not confirmed
+- Oregon State at Fresno State (8:00 PM): Braden Atkinson (right hand) out a 3rd straight game (RotoWire, Nov 23; GV Wire, Nov 27); Maalik Murphy the fill-in; regular starter out
+- Sacramento State at Hawai'i (9:00 PM): Micah Alejado (knee) out for the finale; Bjorn Jurgensen makes his first start (KHON2; West Hawaii Today, Nov 25-26); regular starter out. Sacramento State: Jackson Sharman (hurt Nov 4) likely out again (WagerTalk, Nov 28); Brian Salazar Jr. the fill-in; regular starter out
+
+Judgment calls for the owner:
+- Indiana and Tennessee: no pick. Both regular starters (Josh Hoover, George
+  MacIntyre) are off the availability reports and reported to start (Thamel;
+  On3), but neither team has announced it, the same standard as Michigan /
+  Underwood and Rutgers / Surace last week. Check-in E can bring them back if
+  the teams confirm (both kick off 4:00-5:00 PM Phoenix).
+- East Carolina: no pick. Emory Williams leads in attempts (SPLIT only), but
+  his last 3 starts filled in for Mitch Griffis (concussion), now questionable.
+- UTEP: no pick. Raymond Moore III leads in attempts (SPLIT only) but starts
+  while EJ Colson Jr. (the opening starter) is hurt. On the other reading the
+  engine pick (Northern Illinois 69%) would stand.
+- Picks kept: Rice (CHANGE: Jacurri Brown, healthy, moved to receiver; Gael
+  Ochoa the starter, a coaching decision); James Madison (CHANGE: Billy Napier
+  went back to JC Evans, the camp winner, on merit; Camden Coleman not
+  injured; no explicit "going forward" quote); UCF (Alonza Barnett III, the
+  named starter, back from his hamstring and starting since Nov 7); Utah State
+  (McCae Hillstead, named starter preseason, back from injury); Southern Miss
+  (John White named starter going forward, Nov 6); Oregon (Dylan Raiola, 7 of
+  11 starts, Dante Moore out for the season); Navy (LOW ATTEMPTS, option
+  offense, Gutierrez 9 straight starts); Western Kentucky (SPLIT, Brock Glenn).
+- Agents noted the play-by-play lists MacIntyre as Tennessee's last starter
+  while news says Faizon Brandon started vs LSU; the game is a no-pick either way.
+
+**For check-in E (11:50 AM):** Indiana (Hoover), Tennessee (MacIntyre), Auburn
+(Byrum Brown, SEC final report by 5 PM CT), Houston (Weigman, 90-minute
+report), plus the Big Ten 2-hour reports for Penn State-Maryland and
+Purdue-Indiana, and new injury news for every picked team. A pick comes back only when
+the regular starter is confirmed (re-run both into `/tmp/rerun`, then
+`merge_rerun.py`).
+
 ## College Prompt Football framework (built 2026-10-11)
 
 `prompt_football/cfb.py`: the owner's five criteria and weights, built the same

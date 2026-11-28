@@ -1,0 +1,14 @@
+game_id,away,home,away_score,home_score,final,status,reason,pick,pick_prob,result
+401856880,West Virginia,Utah,28,52,True,NO PICK,"Michael Hawkins Jr. (ankle) doubtful on Thursday's Big 12 availability report (Heartland College Sports, Nov 27); Scotty Fox Jr. the likely starter, not confirmed (KSL, Nov 27)",,,
+401862838,Temple,Memphis,35,31,True,NO PICK,"Starter undecided: Ajani Sheppard (ankle) still nursing the injury, Jaxon Smolik started the last game (Philadelphia Inquirer, Nov 23)",,,
+401856762,Mississippi State,Ole Miss,17,41,True,NO PICK,"Kamario Taylor (foot surgery) out for the season; starter not named: Parker Puckett or AJ Swann (foot, day-to-day), 'still kind of being decided' (Jeff Lebby; Yahoo, Nov 24)",,,
+401864549,North Dakota State,San José State,38,31,True,NO PICK,"Daniel Rolovich (re-aggravated undisclosed injury) missed the last game; Luke Weaver started; starter for this game not confirmed (RotoWire, Nov 23)",,,
+401858544,Minnesota,Wisconsin,5,28,True,NO PICK,"Starter not declared: Colton Joseph started last game, Ryan Hopkins back from the concussion protocol; 'We're not gonna make any declarations right this minute' (Luke Fickell, Yahoo, Nov 23)",,,
+401864546,Air Force,New Mexico,19,42,True,NO PICK,"Liam Szarka (lower leg) out for the season; Kemper Hodges (foot) 'out for a while' (Denver Gazette, Nov 20); starter not named (Evan Medders or Howard Fisher IV)",,,
+401856756,Texas,Texas A&M,16,6,True,NO PICK,"Marcel Reed (not injured) benched for Brady Hart last game; starter not decided: 'No, not sure yet' (Mike Elko, Yahoo, Nov 24)",,,
+401866473,Toledo,Ohio,34,31,True,PICK,,Toledo,0.6744,W
+401869930,App State,South Alabama,13,20,True,NO PICK,"QB job unsettled: Bishop Davenport started the last 3, Jared Hollins started the 6 before and is still competing (RotoWire); no starter named",,,
+401856759,Florida,Florida State,26,10,True,PICK,,Florida,0.6075,W
+401862840,Tulsa,UTSA,22,28,True,PICK,,Tulsa,0.5848,L
+401866472,Buffalo,Akron,17,9,True,PICK,,Buffalo,0.5814,W
+401858536,Nebraska,Iowa,7,31,True,PICK,,Nebraska,0.5066,L
