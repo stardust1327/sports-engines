@@ -3789,6 +3789,29 @@ Purdue-Indiana, and new injury news for every picked team. A pick comes back onl
 the regular starter is confirmed (re-run both into `/tmp/rerun`, then
 `merge_rerun.py`).
 
+**Check-in D, second session (same check-in, Saturday 2026-11-28, about
+6:40-7:00 AM Pacific).** A second scheduled session ran the same check-in
+independently (fresh QB check of all 53 games) and found 5b21f02 already
+pushed. Its files are kept as logged; nothing changed. The two checks agreed on
+50 of 53 games. Where they differed (for the owner and check-in E):
+- Purdue at Indiana: this session found Josh Hoover named the starter over
+  Grant Wilson by Curt Cignetti, with Indiana's announcement reported Saturday
+  morning (Heavy, Nov 28; Pete Thamel via ClutchPoints, Nov 28). Not verified
+  from a team source; check-in E should confirm, and if confirmed bring the pick
+  back (re-run both with `--starter "Indiana=Josh Hoover"` into `/tmp/rerun`,
+  then `merge_rerun.py`; this session's run had Indiana 89% engine, 92%
+  framework).
+- UTEP at Northern Illinois: this session would have kept the pick (Raymond
+  Moore III leads in attempts and has started the last 3, SPLIT only, named
+  starter by interim coach Kyle Beyer Nov 17). The logged no-pick (Colson the
+  opening starter, hurt) is the stricter reading; same open question as
+  Central Michigan / Angel Flores on 11-17.
+- Coastal Carolina at James Madison: this session would have made it a no-pick
+  (CHANGE: JC Evans "appears to have reclaimed" the job, Last Word on Sports,
+  Nov 26; no coach quote found). The logged pick rests on the first session's
+  finding that Napier went back to Evans on merit with Coleman not injured;
+  kept.
+
 ## College Prompt Football framework (built 2026-10-11)
 
 `prompt_football/cfb.py`: the owner's five criteria and weights, built the same
