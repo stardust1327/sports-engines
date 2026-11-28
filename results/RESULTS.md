@@ -3812,6 +3812,26 @@ pushed. Its files are kept as logged; nothing changed. The two checks agreed on
   finding that Napier went back to Evans on merit with Coleman not injured;
   kept.
 
+### Check-in E, Saturday 2026-11-28 (about 11:50 AM-12:25 PM Pacific)
+
+QB news checked for the 30 games kicking off at noon Pacific or later. **No
+picks changed; no new no-picks; files unchanged.**
+- Picks kept: no QB news for any picked team. Penn State-Maryland: Big Ten
+  pregame report (StateCollege.com, Nov 28, 1:43 PM ET) lists no Penn State QB;
+  Maryland's backup Cardell Williams Jr. is a game-time decision, starter Malik
+  Washington not listed. SMU: Kevin Jennings available (conference report).
+  Virginia Tech (RB Marcellous Hawkins out) and Arkansas State (WR Hunter
+  Summers out): no QB listed. Boise State: no new Madsen news (the "out vs.
+  Colorado State" stories are from Nov 6-7).
+- No-picks kept (same standard as check-in D, media reports are not team
+  confirmation): Indiana (Hoover start reported by ESPN's Pete Thamel, SI Nov 28;
+  no Cignetti or team statement found), Tennessee (MacIntyre start reported by
+  On3 and Thamel; off the injury report; no Heupel or team statement), UCLA
+  (Dieffenbach "likely available" per ESPN sources; still questionable),
+  Georgia Tech (Mendoza game-time decision, no update), Auburn (Byrum Brown
+  probable; final SEC report not out yet), Houston (Weigman probable; final
+  report 90 minutes before kickoff, after this check).
+
 ## College Prompt Football framework (built 2026-10-11)
 
 `prompt_football/cfb.py`: the owner's five criteria and weights, built the same
