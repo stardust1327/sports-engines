@@ -1,0 +1,54 @@
+game_id,away,home,away_score,home_score,final,status,reason,pick,pick_prob,result
+401858314,Notre Dame,Syracuse,52,17,True,NO PICK,"Steve Angeli (shoulder) ruled out vs Notre Dame by Fran Brown; Malachi Nelson makes his 3rd start as the fill-in (Yahoo Sports, Nov 23; Daily Orange); regular starter out",,,
+401858311,Boston College,Miami,11,45,True,PICK,,Miami,0.9335604667538876,W
+401856761,Louisville,Kentucky,21,24,True,PICK,,Louisville,0.6482428678968042,L
+401858540,Michigan,Ohio State,0,45,True,NO PICK,"Julian Sayin (fractured throwing elbow, Oct 17) listed out, 5th straight missed game (Eleven Warriors availability report, Nov 25); Luke Fahey the fill-in; regular starter out. Michigan: Bryce Underwood (hamstring) questionable, expected to play 'barring a setback' (Thamel via ClickOnDetroit, Nov 26); not confirmed",,,
+401858313,NC State,North Carolina,6,35,True,NO PICK,"Billy Edwards Jr. (injury, Nov 14) questionable on the ACC availability report (RotoWire, Nov 26); Belichick left the starter open (Chatham Journal, Nov 25); Travis Burgess starts if he can't; starter not confirmed",,,
+401861969,UConn,Wyoming,17,10,True,NO PICK,"Tyler Hughes (fractured right forearm) missed 2 straight, doubtful vs UConn; Landon Sims the fill-in (Athlon; Samuel Burkett, Nov 26); regular starter out",,,
+401862842,Navy,Charlotte,28,26,True,PICK,,Navy,0.8996765251506661,W
+401866474,Central Michigan,Ball State,17,10,True,PICK,,Ball State,0.5017265766514539,L
+401869954,Louisiana Tech,Georgia Southern,3,41,True,PICK,,Georgia Southern,0.5625862752702454,W
+401858537,Illinois,Northwestern,17,31,True,NO PICK,"Katin Houser (throwing hand, Nov 21) ruled out on the Big Ten availability report; Carson Boyd expected to start (News-Gazette, Nov 27); regular starter out. Northwestern: Aidan Chiles (upper body) out a 4th straight game, Nicco Marchiol the fill-in (Yahoo, Nov 26); regular starter out",,,
+401856758,LSU,Arkansas,25,10,True,PICK,,LSU,0.869392692780772,W
+401862837,Florida Atlantic,East Carolina,42,16,True,NO PICK,"Mitch Griffis (concussion, out since Nov 14) questionable this week (RotoWire, Nov 23); Emory Williams expected to start as the fill-in; starter not confirmed",,,
+401870804,Kennesaw State,Western Kentucky,35,31,True,NO PICK,"Rickie Collins (undisclosed, hurt Nov 7) has missed 3 games and is questionable again; Landon Varnes the expected fill-in (RotoWire, Nov 21; cfbanalytics tracker); regular starter out or not confirmed",,,
+401871102,Marshall,UL Monroe,27,17,True,NO PICK,"QB changed last game (Austin Carlisle started over Aidan Armenta, who started the 7 before; Armenta not injured); no coach statement naming a starter, split expected to continue (RotoWire; WV MetroNews, Nov 28); starter not named",,,
+401871103,Southern Miss,Old Dominion,27,10,True,NO PICK,"Ricky Rahne has not named a starter between Jaxon Potter (last 4 starts) and Quinn Henicle (WTKR, Nov 17); they split snaps vs UConn; Henicle probable on the Sun Belt report (RotoWire, Nov 25); starter not confirmed",,,
+401856875,UCF,Colorado,28,47,True,PICK,,Colorado,0.6088022540630116,W
+401856878,Kansas State,Iowa State,20,38,True,NO PICK,"Avery Johnson (lower leg, Oct 17) still out; fill-in Dillon Duff questionable on the Big 12 availability report (RotoWire, Nov 25), 'day-to-day' per Collin Klein (Nov 27); regular starter out, fill-in not confirmed",,,
+401862841,Army,Rice,35,17,True,PICK,,Rice,0.5041146080717482,L
+401869947,Coastal Carolina,James Madison,10,66,True,PICK,,James Madison,0.873090734718692,W
+401869959,Louisiana,Georgia State,40,38,True,NO PICK,"Cameran Brown (undisclosed, Oct 24) has missed 4 straight, questionable on the Sun Belt availability report (RotoWire, Nov 25); Ayden Pereira the fill-in; regular starter out or not confirmed",,,
+401871063,Liberty,Missouri State,52,29,True,PICK,,Liberty,0.8579065257447179,W
+401871082,Sam Houston,Florida International,16,28,True,NO PICK,"Landyn Locke (leg injury) off the depth chart; Mason Holtzclaw named to start vs FIU (Fobbs Talks Ball, Nov 27); regular starter out",,,
+401871083,New Mexico State,Middle Tennessee,35,49,True,PICK,,Middle Tennessee,0.5090512121151803,W
+401856764,South Carolina,Clemson,17,21,True,NO PICK,"Tait Reynolds (knee, Nov 14) out for the season and Christopher Vizzina (concussion) out (Swinney; Yahoo, Nov 23); Trent Pearman the fill-in; regular starter out",,,
+401858317,Virginia,Virginia Tech,37,13,True,PICK,,Virginia Tech,0.5287754793825781,L
+401869939,Troy,Arkansas State,7,21,True,PICK,,Arkansas State,0.5418727421802595,W
+401856760,Georgia Tech,Georgia,0,63,True,NO PICK,"Alberto Mendoza a game-time decision per Brent Key; Grady Adamson (collarbone) out; Graham Knowles the alternative (SI; AP, Nov 24); starter not confirmed",,,
+401858312,Duke,Wake Forest,7,31,True,PICK,,Wake Forest,0.8892510087852363,W
+401858543,USC,UCLA,45,10,True,NO PICK,"Ty Dieffenbach (hip) questionable on the Big Ten availability report (Yahoo, Nov 27); Madden Iamaleava took first-team reps; Nico Iamaleava out for the season; starter not confirmed",,,
+401856876,Cincinnati,BYU,10,42,True,PICK,,BYU,0.8675339527008267,W
+401858316,SMU,Stanford,34,35,True,PICK,,SMU,0.7265239202711578,L
+401858539,Penn State,Maryland,27,26,True,PICK,,Penn State,0.5368039096930047,W
+401862839,Tulane,South Florida,24,34,True,NO PICK,"Michael Van Buren Jr. (undisclosed, Oct 31) ruled out Nov 6 and 12, no news of a return (RotoWire); Luke Kromenhoek 'probably' starts as the fill-in (Yahoo, Nov 25); regular starter out or not confirmed",,,
+401864550,UTEP,Northern Illinois,24,31,True,NO PICK,"EJ Colson Jr. (opening starter, undisclosed injury) out on the Mountain West availability report (RotoWire, Nov 26); Raymond Moore III starts while Colson is hurt (RotoWire, Nov 17); regular starter out",,,
+401866475,Massachusetts,Bowling Green,16,13,True,NO PICK,"Pop Watson III (ankle) won't play, 'We'll obviously start Logan' (Joe Harasymiak; Daily Hampshire Gazette, Nov 25); regular starter out. Bowling Green: Jay Kastantin (undisclosed) out the last 2 games (RotoWire, Nov 20), status 'still unclear' (Athlon); Austin Novosad the fill-in; not confirmed",,,
+401871062,Jacksonville State,Delaware,28,14,True,PICK,,Delaware,0.5505772083600383,L
+401862843,UAB,North Texas,8,23,True,NO PICK,"Tayven Jackson (shoulder fractures, Nov 14) out or doubtful; fill-in Chris Jimerson Jr. (knee) out for the year; no starter named, WR James Tyre expected at QB (Denton Record-Chronicle, Nov 26); regular starter out",,,
+401856763,Oklahoma,Missouri,34,31,True,PICK,,Missouri,0.5006991946398139,L
+401858542,Michigan State,Rutgers,25,21,True,NO PICK,"Alessio Milivojevic (left arm) out a 2nd straight game, Cam Fancher questionable; Kayd Coffman in line to start (MLive/Lansing State Journal via ByteWire, Nov 28); regular starter out. Rutgers: Dylan Lonergan probable, AJ Surace questionable, starter not confirmed (RotoWire, Nov 25)",,,
+401860926,Boise State,Colorado State,49,28,True,PICK,,Boise State,0.8731555462936187,W
+401856877,Kansas,Oklahoma State,47,49,True,PICK,,Oklahoma State,0.6728695116123663,W
+401860929,San Diego State,Washington State,14,20,True,NO PICK,"QB changed: Stone Saunders has started since Jayden Denegal's ankle injury (Oct 17); Lewis called it day-to-day (SI, Nov 10); Saunders reported to keep the job (Idaho Press, Nov 18), not announced by the team; starter not confirmed",,,
+401856765,Tennessee,Vanderbilt,26,12,True,NO PICK,"QB changed last game (Faizon Brandon started vs LSU for the injured George MacIntyre); MacIntyre off the SEC availability report and reported to start (On3 via Saturday Down South, Nov 27), not announced by the team; starter not confirmed",,,
+401858538,Purdue,Indiana,14,41,True,NO PICK,"QB changed (Grant Wilson started the last 2); Josh Hoover, off the injury report, reported to start by ESPN's Pete Thamel (Athlon, Nov 28), Cignetti has not named a starter publicly; starter not confirmed",,,
+401856757,Auburn,Alabama,30,23,True,NO PICK,"Byrum Brown (undisclosed, missed last game) upgraded to probable and expected to start (On3's Pete Nakos; Yahoo, Nov 28); final SEC report due by 5 PM CT; Tristan Ti'a started last game; starter not confirmed",,,
+401858541,Washington,Oregon,33,27,True,PICK,,Oregon,0.766780924716307,L
+401858315,Pittsburgh,California,17,41,True,NO PICK,"Mason Heintschel (torn ACL) out for the season (247Sports, Nov 12); Holden Geriner starts 'if healthy', else Corey Dailey (SI; TribLive, Nov 27); regular starter out",,,
+401856873,Arizona State,Arizona,21,42,True,NO PICK,"Mikey Keene (knee) out; Jake Fette starts in his place for a 5th straight game (Arizona Daily Star, Nov 24); regular starter out",,,
+401864548,Nevada,UNLV,14,34,True,PICK,,UNLV,0.5849599508562061,W
+401856874,Baylor,Houston,27,30,True,NO PICK,"Conner Weigman (throwing shoulder, missed the West Virginia game) upgraded to probable; final availability report 90 minutes before kickoff (Houston Chronicle via Yahoo, Nov 28); Keisean Henderson started last game; starter not confirmed",,,
+401860928,Texas State,Utah State,31,37,True,PICK,,Texas State,0.6980518966413377,L
+401860927,Oregon State,Fresno State,38,10,True,NO PICK,"Braden Atkinson (right hand) out a 3rd straight game (RotoWire, Nov 23; GV Wire, Nov 27); Maalik Murphy the fill-in; regular starter out",,,
+401864547,Sacramento State,Hawai'i,13,16,True,NO PICK,"Micah Alejado (knee) out for the finale; Bjorn Jurgensen makes his first start (KHON2; West Hawaii Today, Nov 25-26); regular starter out. Sacramento State: Jackson Sharman (hurt Nov 4) likely out again (WagerTalk, Nov 28); Brian Salazar Jr. the fill-in; regular starter out",,,

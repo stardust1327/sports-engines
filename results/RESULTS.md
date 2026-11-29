@@ -1714,6 +1714,29 @@ Nov 27); Carson Beck out, Josh Johnson starts (Mike LaFleur via ESPN, Nov 27);
 Jaxson Dart (Giants) on IR since Sept 24, McCarthy the starter since his trade
 (giants.com transactions).
 
+**Sunday check (F), 2026-11-29, about 8:40-9:20 AM Pacific. No pick changed.**
+Both models keep the Friday-lock picks (Bengals, Colts/Giants split, Vikings,
+Jaguars, Browns; Monday's Buccaneers waits for check-in G) and the same 5 Sunday
+no-picks. Two no-pick reasons updated in both files with `set_nopick.py`.
+- Early games, inactives (8:30 AM): Vikings.com inactives (Nov 29): "Kirk
+  Cousins will make his third start for the Vikings"; Kyler Murray the backup;
+  Wentz and Brosmer inactive. Falcons inactives (Falcons Wire via Yahoo, Nov 29):
+  QB Jack Strand (emergency third QB) only; Michael Penix Jr. the starter (Heavy,
+  Nov 28). Colts inactives (NBC Sports, Nov 29): QB Shane Buechele only, not
+  Richardson. FantasyPros' Week 12 inactives list no QB for the Saints, Bengals,
+  Giants, Colts, Titans or Jaguars. Picks stand.
+- Seahawks at 49ers: stays a no-pick. Brock Purdy (ankle) ruled out, Mac Jones
+  starts (Kyle Shanahan via ESPN, Nov 27); Sam Darnold off the report and
+  returning. Reason updated.
+- Patriots at Chargers: stays a no-pick (Maye out). Justin Herbert (concussion)
+  ruled out; DJ Uiagalelei starts (ESPN, Nov 27). Reason updated.
+- Commanders at Cardinals, Jets at Dolphins, Ravens at Texans: unchanged.
+- Raiders at Browns (night): Fernando Mendoza set for his third start (Las Vegas
+  Sun and World Today News headlines, Nov 29); no injury news on Deshaun Watson
+  (the "NBC drops Watson" story, Heavy Nov 28, is about a TV promo). Pick stands.
+- Not reached: the official inactive lists for the Raiders-Browns game (out
+  about 4:50 PM Pacific); no later check-in is scheduled before that kickoff.
+
 ## College football midweek, 2026-10-13 to 10-16 (engine and framework)
 
 Engine files: `cfb_2026-10-13_picks.csv` through `cfb_2026-10-16_picks.csv`.
@@ -3831,6 +3854,26 @@ picks changed; no new no-picks; files unchanged.**
   Georgia Tech (Mendoza game-time decision, no update), Auburn (Byrum Brown
   probable; final SEC report not out yet), Houston (Weigman probable; final
   report 90 minutes before kickoff, after this check).
+
+### Results, graded at the Sunday check (F), 2026-11-29 about 8:45 AM Pacific
+
+All 53 games final. `results/grade_picks.py` -> `cfb_2026-11-28_graded.csv`,
+`prompt_cfb_2026-11-28_graded.csv`. 29 no-picks in both models, kept off the
+record.
+
+| Model | Record | 70%+ | 60-70% | Under 60% |
+|---|---|---|---|---|
+| Engine (official) | **15-9** | 8-2 | 2-2 | 5-5 |
+| Framework | 16-8 | 7-1 | 3-3 | 6-4 |
+
+- Engine losses: Oregon (76.7%, lost 27-33), SMU (72.7%, lost 35-34), Texas
+  State (69.8%), Louisville (64.8%), and five under 60% (Ball State, Rice,
+  Virginia Tech, Delaware, Missouri).
+- Where the models split: framework right on Army, Jacksonville State and
+  Central Michigan (engine Rice, Delaware, Ball State); engine right on Middle
+  Tennessee and Arkansas State (framework New Mexico State, Troy).
+- Off the record (no-pick leans, `nopick_leans.py`): engine 20-9, framework
+  17-12.
 
 ## College Prompt Football framework (built 2026-10-11)
 
