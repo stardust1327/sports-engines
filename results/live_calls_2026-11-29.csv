@@ -1,2 +1,5 @@
 sport,game_id,matchup,called_at_pt,period,clock,score,call,win_chance,threshold,final,result
 nfl,401873090,Titans at Jaguars,11.29.2026 11:53 AM,3,12:10,"Titans 10, Jaguars 31",Jaguars,0.9916,0.98,,
+nfl,401873087,Saints at Bengals,11.29.2026 12:53 PM,4,2:00,"Saints 3, Bengals 19",Bengals,0.999,0.98,,
+nfl,401873089,Jets at Dolphins,11.29.2026 12:53 PM,4,10:36,"Jets 20, Dolphins 6",Jets,0.9915,0.98,,
+nfl,401873084,Falcons at Vikings,11.29.2026 12:53 PM,4,3:34,"Falcons 14, Vikings 28",Vikings,0.9963,0.98,,
