@@ -1,0 +1,2 @@
+sport,game_id,matchup,called_at_pt,period,clock,score,call,win_chance,threshold,final,result
+nfl,401873090,Titans at Jaguars,11.29.2026 11:53 AM,3,12:10,"Titans 10, Jaguars 31",Jaguars,0.9916,0.98,,
