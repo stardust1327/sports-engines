@@ -1737,6 +1737,19 @@ no-picks. Two no-pick reasons updated in both files with `set_nopick.py`.
 - Not reached: the official inactive lists for the Raiders-Browns game (out
   about 4:50 PM Pacific); no later check-in is scheduled before that kickoff.
 
+**Monday night check (G), 2026-11-30, about 3:48-4:15 PM Pacific: no change.**
+Panthers at Buccaneers: Baker Mayfield (foot/right thumb) and Bryce Young (foot)
+practiced fully Thursday-Saturday and carry no game designation on the final
+report (Panthers.com Week 12 injury report: game status "(-)", "Not listed");
+theScore's Week 12 inactives page lists Mayfield "Will play"; RotoWire (Nov 30)
+lists both as the projected starters. Buccaneers' SPLIT flag: Mayfield is the
+season leader in attempts and the last starter. The official inactive lists
+weren't reachable before this check (Legion Report's page refused automated
+reading; SI's list was from 2024; Buccaneers.com, Nov 30, says six inactives
+are named before kickoff without listing them); the only Nov 30 inactive found
+is WR Jalen McMillan (SI, Nov 30). No page lists either QB as out or inactive.
+Pick stands in both models: Buccaneers (engine 60.8%, framework 63.2%).
+
 ## College football midweek, 2026-10-13 to 10-16 (engine and framework)
 
 Engine files: `cfb_2026-10-13_picks.csv` through `cfb_2026-10-16_picks.csv`.
