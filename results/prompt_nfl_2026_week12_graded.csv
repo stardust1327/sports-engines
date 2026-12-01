@@ -1,0 +1,17 @@
+game_id,away,home,away_score,home_score,final,status,reason,pick,pick_prob,result
+401873090,Titans,Jaguars,20,37,True,PICK,,Jaguars,0.8889,W
+401873087,Saints,Bengals,9,19,True,PICK,,Bengals,0.7844,W
+401873079,Packers,Rams,13,26,True,PICK,,Rams,0.7711,W
+401873080,Eagles,Cowboys,39,38,True,NO PICK,"Jalen Hurts (blood clots) on injured reserve, out for the season; Joe Milton to start (PhillyVoice, Nov 23)",,,
+401873086,Raiders,Browns,16,13,True,PICK,,Browns,0.6933,L
+401873084,Falcons,Vikings,14,28,True,PICK,,Vikings,0.6819,W
+401873085,Ravens,Texans,23,26,True,NO PICK,"Lamar Jackson (right thumb, surgery) on injured reserve, out 6-10 weeks (Jesse Minter, Nov 13); Jacoby Brissett starts",,,
+401873092,Commanders,Cardinals,27,17,True,NO PICK,"Gardner Minshew (elbow, UCL surgery) out for the season; Carson Beck (back spasms) ruled out Friday; Josh Johnson starts (ESPN and Arizona Sports, Nov 27)",,,
+401873091,Seahawks,49ers,17,20,True,NO PICK,"Brock Purdy (ankle) ruled out; Mac Jones starts (Kyle Shanahan via ESPN, Nov 27; Purdy on Sunday's inactive list, FantasyPros). Sam Darnold (quadriceps, ribs) off the injury report and returning (ESPN, Nov 27)",,,
+401873094,Panthers,Buccaneers,38,20,True,PICK,,Buccaneers,0.6319,L
+401873088,Giants,Colts,34,30,True,PICK,,Giants,0.5465,W
+401873093,Patriots,Chargers,35,10,True,NO PICK,"Drake Maye (fractured fibula) out; Tommy DeVito starts ('Tommy's our starter,' Mike Vrabel, Nov 23). Also Justin Herbert (concussion) ruled out; DJ Uiagalelei starts (ESPN, Nov 27; Herbert on Sunday's inactive list, FantasyPros)",,,
+401873089,Jets,Dolphins,23,12,True,NO PICK,"Malik Willis (groin) on injured reserve, earliest return Week 14; Kyle McCord starts (Heavy via Yahoo, Nov 23); neither QB on the Dolphins' final report (Dolphins Wire, Nov 27)",,,
+401873083,Broncos,Steelers,5,27,True,PICK,,Steelers,0.5114,W
+401873082,Chiefs,Bills,10,13,True,PICK,,Chiefs,0.5078,L
+401873081,Bears,Lions,39,35,True,PICK,,Lions,0.5036,L

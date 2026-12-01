@@ -1750,6 +1750,92 @@ are named before kickoff without listing them); the only Nov 30 inactive found
 is WR Jalen McMillan (SI, Nov 30). No page lists either QB as out or inactive.
 Pick stands in both models: Buccaneers (engine 60.8%, framework 63.2%).
 
+### 2026 Week 12 final (Tuesday run, 2026-12-01)
+
+All 16 games final. Graded with `nfl_cfbmethod/grade.py --season 2026 --week 12`
+(engine) and `results/grade_picks.py` (framework). **Engine (official) 4-6,
+framework 6-4** (6 no-picks; no ties). Wins in both: Rams, Bengals, Vikings,
+Jaguars. Losses in both: Lions (39-35 Bears), Chiefs (10-13 at Buffalo), Browns
+(13-16 vs the Raiders), Buccaneers (20-38 vs the Panthers). The two splits went to
+the framework: Steelers 27-5 over the Broncos, Giants 34-30 at the Colts. Season
+(logged picks): engine 50-34-1, framework 58-26-1.
+- Closing-line check (Week 12, 10 games): closing-line favorite 7-3; Brier engine
+  0.2712, close 0.2196; engine picked the market underdog 3 times (0-3); 5+ points
+  more confident than the close 1-3 (-2.27 units). All graded weeks (85 games):
+  engine 50-34-1, closing-line favorite 60-24-1; Brier 0.2368 vs 0.1987; market
+  underdog 2-12; 5+ points more confident than the close 10-18 (-11.82 units).
+- Off the record (no picks): engine 5-1 (Cowboys lost; Jets, Texans, Patriots,
+  Commanders, 49ers won); framework 5-1 (same). Running NFL total
+  (`nopick_leans.py`): engine 21-8, framework 19-10.
+
+### 2026 Week 13 (Tuesday run, 2026-12-01)
+
+Both models' first run of the week, straight into `results/`, about 7:20-8:20 AM
+Pacific: engine for 2026-12-03, 12-06 and 12-07; framework with the engine's
+`_qbs.csv` (no `--refresh`; the Friday lock refreshes). No-picks applied to both
+with `set_nopick.py`. No `--starter` needed: every picked team's expected starter
+is its last starter. Engine backtest with today's data: 962-560 (70%+ 273-95,
+60-70% 303-164, under 60% 386-301); 2026 out of sample 83-46. Framework backtest
+561-332 (Brier 0.2230); 2026 out of sample 86-44. Bye: Ravens, Raiders, Colts,
+Jets.
+
+| Game (Phoenix kickoff) | Engine (official) | Framework |
+|---|---|---|
+| Chiefs at Rams (Thu 6:15 PM) | Rams 61.8% | Rams 54.7% (24-22) |
+| Jaguars at Bears (Sun 11:00 AM) | Jaguars 60.0% | Jaguars 59.6% (25-22) |
+| Commanders at Titans (11:00 AM) | Commanders 57.0% | Commanders 61.6% (25-22) |
+| Lions at Falcons (11:00 AM) | Lions 67.5% | Lions 63.3% (26-22) |
+| Panthers at Vikings (2:25 PM) | Vikings 54.6% | Vikings 70.2% (26-19) |
+| Texans at Steelers (6:20 PM) | **Texans 63.0%** | **Steelers 53.2% (23-22)** |
+| Cowboys at Seahawks (Mon 6:15 PM) | Seahawks 62.0% | Seahawks 58.1% (26-23) |
+
+The models agree on 6 of 7 picks; split on Texans at Steelers. No engine pick
+reaches 70%. Leans (60-70%, both agree): Lions, Seahawks, Rams.
+
+No pick (both), 7 games:
+- 49ers at Giants: Brock Purdy (mid-ankle sprain) missed Week 12 and is "not
+  guaranteed" to play (Adam Schefter via NBC Sports, Nov 29); return to practice
+  decided Wednesday; starter not confirmed.
+- Bengals at Browns: Deshaun Watson (left knee) out for the season (Yahoo, Nov
+  30); Shedeur Sanders starts (Todd Monken via DraftKings Network, Dec 1).
+- Chargers at Buccaneers: Justin Herbert (concussion) still in the protocol as of
+  Monday, status uncertain (Jim Harbaugh via RotoWire, Nov 30); DJ Uiagalelei
+  starts if he isn't cleared.
+- Packers at Saints: Tyler Shough (right shoulder) hurt in Week 12, left briefly
+  and returned; "we should know in the next day or so" (Kellen Moore via
+  DraftKings Network, Dec 1); starter not confirmed.
+- Dolphins at Broncos: Malik Willis (groin) on IR, Jeff Hafley "not sure" he's
+  ready to come off IR after this game (Heavy, Nov 30); Kyle McCord starts.
+- Eagles at Cardinals: Jalen Hurts out for the season (Joe Milton starts); also
+  Carson Beck (back spasms) starts only "if healthy", else Kedon Slovis (Mike
+  LaFleur via CBS Sports, Nov 30).
+- Bills at Patriots: Drake Maye (fractured right fibula) out, likely for the
+  season; Tommy DeVito starts.
+
+Off the record: engine 49ers 71.3%, Bengals 62.3%, Buccaneers 74.4%, Saints
+51.0%, Broncos 76.3%, Cardinals 56.6%, Bills 54.6%.
+
+QB check (news Nov 29-Dec 1; Wednesday reports aren't out yet):
+- Bears: Caleb Williams (abdomen) had a precautionary X-ray after a fall vs the
+  Lions and said he's "fine"; likely a bruise (Chicago Sun-Times via DraftKings
+  Network, Dec 1). Not in doubt by the news; pick stands, re-check Wednesday.
+- Steelers (CHANGE): Mason Rudolph the starter after Aaron Rodgers was benched
+  and released (coaching decision, see Week 12); he's the last starter. Vikings
+  (CHANGE): Kirk Cousins the starter by coaching decision (see Week 12). Picks
+  stand.
+- SPLIT with the last starter playing and no injury news, picks stand: Falcons
+  (Penix), Commanders (Daniels), Seahawks (Darnold, back from injury in Week 12).
+- Other picked teams, no QB injury news found (Yahoo and DraftKings Network
+  Week 13 injury roundups, Nov 30-Dec 1): Mahomes, Stafford, Lawrence, Ward,
+  Goff, Young, Stroud, Prescott.
+
+**For the next check-ins:** Wednesday (B): Chiefs-Rams statuses; Williams,
+Purdy, Herbert, Shough and Beck practice reports. Thursday (B): Chiefs-Rams
+inactives. Friday lock (C): a no-pick comes back only if the regular starter is
+confirmed (Purdy, Herbert, Shough; the Cardinals game stays a no-pick while Hurts
+is out). Browns, Dolphins, Eagles and Patriots stay no-picks while their regular
+starters are out. Monday's statuses come Saturday (final word at check-in G).
+
 ## College football midweek, 2026-10-13 to 10-16 (engine and framework)
 
 Engine files: `cfb_2026-10-13_picks.csv` through `cfb_2026-10-16_picks.csv`.
@@ -3887,6 +3973,44 @@ record.
   Tennessee and Arkansas State (framework New Mexico State, Troy).
 - Off the record (no-pick leans, `nopick_leans.py`): engine 20-9, framework
   17-12.
+
+## College football Friday 2026-12-04, conference title games (Tuesday run, 2026-12-01)
+
+Both models' first runs, straight into `results/`, about 8:00-8:20 AM Pacific
+(`cfb/run.py --date 2026-12-04`, `prompt_football/cfb.py --date 2026-12-04`).
+No college games Tuesday-Thursday. These are conference championship games
+(not bowls or playoff), run as regular-season games with the locked method.
+No-picks applied to both with `set_nopick.py`. Saturday 12-05 (5 games) is
+check-in D's.
+
+| Game (Phoenix kickoff) | Engine (official) | Framework |
+|---|---|---|
+| Jacksonville State at Liberty (CUSA, 4:00 PM) | Liberty 84% | Liberty 75% (33-22) |
+| Louisiana Tech at Georgia Southern (Sun Belt, 5:00 PM) | Georgia Southern 65% | Georgia Southern 72% (30-21) |
+| Texas Tech at Utah (Big 12, 6:00 PM) | Utah 75% | Utah 67% (32-25) |
+
+The models agree on all 3. Engine 70%+: Liberty, Utah.
+
+No pick (both), 2 games:
+- San Diego State at Boise State (Pac-12, 6:00 PM): QB changed: Stone Saunders
+  has started since Jayden Denegal's ankle injury (Oct 17); Denegal cleared and
+  Saunders reported to keep the job (Idaho Press, Nov 18), not announced by the
+  team; starter not confirmed. Off record: engine Boise State 87%.
+- North Dakota State at New Mexico (Mountain West, 7:00 PM): Nathan Hayes
+  (regular starter, injury) missed the last game and Preston Brown made his first
+  start; Tim Polasek "optimistic" Hayes is ready (ByteWire citing InForum, Nov
+  28), not confirmed. Also New Mexico changed QBs (Luke Moga started the last 2
+  after Toa Fa'avae started 9), reason not given, starter not named (golobos.com,
+  Nov 21 and 30). Off record: engine New Mexico 75%.
+
+QB check, picked teams: Texas Tech (CHANGE): Thomas Castellanos has started
+since Will Hammond was benched before the Oct 31 game (Yahoo, Oct 31), a
+coaching decision, no injury news; pick stands. Louisiana Tech (LOW ATTEMPTS,
+13 passes in a 41-3 loss): Blake Baker is the season leader and started; no
+injury news (Shreveport-Bossier Journal, Nov 30). Georgia Southern (SPLIT): Max
+Johnson the last starter, no injury news. Liberty: Deshawn Purdie threw for 361
+yards Nov 28 (libertyflames.com, Nov 30). No injury news for Jacksonville
+State's Caden Creel or Utah's Devon Dampier. Re-checked at the Friday lock (C).
 
 ## College Prompt Football framework (built 2026-10-11)
 
