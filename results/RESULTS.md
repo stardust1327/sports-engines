@@ -1836,6 +1836,21 @@ confirmed (Purdy, Herbert, Shough; the Cardinals game stays a no-pick while Hurt
 is out). Browns, Dolphins, Eagles and Patriots stay no-picks while their regular
 starters are out. Monday's statuses come Saturday (final word at check-in G).
 
+**Midweek check (B), Wednesday 2026-12-02, about 3:50 PM Pacific.** No pick changes.
+- NFL Thursday night, Chiefs at Rams (Thu 6:15 PM Phoenix): Wednesday's final
+  reports give neither QB a game designation. Matthew Stafford (right elbow) and
+  Patrick Mahomes (knee/right elbow) are listed with no status (therams.com Week
+  13 injury report, Dec 2). Out for the Chiefs: Jaylon Moore, Trey Smith, Jalen
+  Royals, Omarr Norman-Lott; Rams: Coleman Shelton. Rams pick stands (engine
+  61.8%, framework 54.7%); inactives at Thursday's check.
+- No college games today (the next are Friday's title games).
+- Sunday QBs, Wednesday practice (for the Friday lock; no changes now): Caleb
+  Williams (finger) full practice (CBS Sports, Dec 2), so the Jaguars pick
+  stands; Brock Purdy (ankle) limited (NBC Sports, Dec 2) and Justin Herbert
+  (concussion) limited (RotoWire, Dec 2), so those games stay no-picks; Tyler
+  Shough did not practice (Yahoo/Canal Street Chronicles, Dec 2), so the Packers
+  at Saints game stays a no-pick.
+
 ## College football midweek, 2026-10-13 to 10-16 (engine and framework)
 
 Engine files: `cfb_2026-10-13_picks.csv` through `cfb_2026-10-16_picks.csv`.
