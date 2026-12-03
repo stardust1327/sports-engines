@@ -1851,6 +1851,15 @@ starters are out. Monday's statuses come Saturday (final word at check-in G).
   Shough did not practice (Yahoo/Canal Street Chronicles, Dec 2), so the Packers
   at Saints game stays a no-pick.
 
+**Midweek check (B), Thursday 2026-12-03, about 3:50 PM Pacific.** No pick changes.
+- NFL Thursday night, Chiefs at Rams (Thu 6:15 PM Phoenix): both starting QBs
+  cleared. Patrick Mahomes (knee/elbow) and Matthew Stafford (elbow) carry no game
+  designation on the final reports (SportsBettingDime; Heavy, Dec 3: Mahomes
+  practiced without limitation). Chiefs inactives posted so far (FantasyPros): Jalen
+  Royals, Omarr Norman-Lott; neither QB inactive. Rams pick stands (engine 61.8%,
+  framework 54.7%).
+- No college games today (the next are Friday's title games).
+
 ## College football midweek, 2026-10-13 to 10-16 (engine and framework)
 
 Engine files: `cfb_2026-10-13_picks.csv` through `cfb_2026-10-16_picks.csv`.
