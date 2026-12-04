@@ -1860,6 +1860,75 @@ starters are out. Monday's statuses come Saturday (final word at check-in G).
   framework 54.7%).
 - No college games today (the next are Friday's title games).
 
+**Friday lock (C), 2026-12-04, about 1:40-2:40 PM Pacific: Week 13 picks
+locked Friday.** Both models re-run into `/tmp/rerun` with the current no-picks
+(engine for 12-06 and 12-07; framework with `--refresh` and `--starter
+"SF=Brock Purdy"`) and merged with `merge_rerun.py` (13 games refreshed in each
+file; the Thursday game was final and left as logged). Engine backtest 966-556
+(70%+ 273-95); 2026 out of sample 83-46. Framework backtest 561-332 (Brier
+0.2229); 2026 out of sample 86-45.
+
+| Game (Phoenix kickoff) | Engine (official) | Framework |
+|---|---|---|
+| Chiefs at Rams (Thu, final) | Rams 61.8% | Rams 54.7% (24-22) |
+| 49ers at Giants (Sun 11:00 AM) | 49ers 71.3% | 49ers 77.2% (29-20) |
+| Jaguars at Bears (11:00 AM) | Jaguars 59.6% | Jaguars 59.5% (25-22) |
+| Commanders at Titans (11:00 AM) | Commanders 57.2% | Commanders 62.0% (26-22) |
+| Panthers at Vikings (2:25 PM) | Vikings 54.7% | Vikings 69.1% (25-19) |
+| Texans at Steelers (6:20 PM) | **Texans 63.2%** | **Steelers 53.4% (23-22)** |
+| Cowboys at Seahawks (Mon 6:15 PM) | Seahawks 62.4% | Seahawks 58.1% (26-23) |
+
+Changes:
+- **49ers at Giants: pick back in both models (49ers).** Brock Purdy (ankle) has
+  no injury designation and is "good to go" (Kyle Shanahan via ESPN, Dec 4).
+  Giants: J.J. McCarthy the starter going forward; no Giants QB on the Friday
+  report (Giants.com, Dec 4). Framework re-run with `--starter "SF=Brock Purdy"`
+  (its default was the last starter, Mac Jones). Engine 49ers 71.3% (act on),
+  framework 77.2%.
+- **Lions at Falcons: now a no-pick in both models** (was Lions, engine 67.5%,
+  framework 63.3%). Michael Penix Jr. (back) questionable after missing
+  Friday's practice, MRI Friday afternoon; Andy Dalton starts if he can't (Kevin
+  Stefanski via NBC Sports/PFT, Dec 4); starter not confirmed.
+- Win chances moved slightly with the refreshed data; no other pick changed
+  side. Still split on Texans at Steelers.
+
+No pick (both), 7 games, reasons updated where the Friday reports added news:
+- Lions at Falcons: as above.
+- Bengals at Browns: Deshaun Watson (left knee) out for the season; Shedeur
+  Sanders starts. Also Joe Burrow (ankle) questionable, Zac Taylor expects him to
+  play (NFL.com, Dec 4).
+- Packers at Saints: Tyler Shough (right shoulder) ruled out; Spencer Rattler
+  starts (Kellen Moore via NFL.com, Dec 4).
+- Chargers at Buccaneers: Justin Herbert (concussion) questionable, full
+  practice Friday but still awaiting final clearance from the protocol (NBC
+  Sports/PFT, Dec 4); DJ Uiagalelei starts if he isn't cleared.
+- Dolphins at Broncos: Malik Willis (groin) on IR; Kyle McCord starts.
+- Eagles at Cardinals: Jalen Hurts out for the season (Joe Milton starts);
+  Carson Beck (back) ruled out, Kedon Slovis starts (Mike LaFleur via NFL.com,
+  Dec 4).
+- Bills at Patriots: Drake Maye (fractured right fibula) ruled out; Tommy DeVito
+  starts.
+
+Off the record: engine Lions 67.5%, Bengals 62.5%, Saints 51.3%, Buccaneers
+74.5%, Broncos 76.6%, Cardinals 56.5%, Bills 55.0%; framework Lions 64%,
+Bengals 67%, Packers 56%, Buccaneers 76%, Broncos 77%, Eagles 55%, Bills 70%.
+PDF: `results/report_2026-12-04_C.pdf`.
+
+QB check, final Friday reports (Dec 4): no designation for Caleb Williams (full
+all week, Bears report via Yahoo), C.J. Stroud (ankle, full; Texans report via
+Steelers Depot), Bryce Young (off the report, Yahoo), Jayden Daniels (elbow,
+full; Commanders.com game status); no QB on the Jaguars, Titans, Vikings or
+Steelers reports (Yahoo, TeamRankings, Steelers Depot). Steelers (CHANGE): Mason
+Rudolph and Vikings (CHANGE): Kirk Cousins remain the starters by coaching
+decision. Monday (statuses Saturday, final word at G): Sam Darnold stays the
+starter, "Sam gives us the best chance to win" (Mike Macdonald via TSN, Nov 30;
+Drew Lock to have season-ending elbow surgery, NFL.com, Dec 4); no Dak Prescott
+injury news found.
+
+**For the next check-ins:** Sunday (F): Penix after his MRI (a pick comes back
+only if he's confirmed) and Herbert's protocol clearance (same), plus early
+inactives for every picked team. Monday (G): Prescott and Darnold.
+
 ## College football midweek, 2026-10-13 to 10-16 (engine and framework)
 
 Engine files: `cfb_2026-10-13_picks.csv` through `cfb_2026-10-16_picks.csv`.
@@ -4035,6 +4104,20 @@ injury news (Shreveport-Bossier Journal, Nov 30). Georgia Southern (SPLIT): Max
 Johnson the last starter, no injury news. Liberty: Deshawn Purdie threw for 361
 yards Nov 28 (libertyflames.com, Nov 30). No injury news for Jacksonville
 State's Caden Creel or Utah's Devon Dampier. Re-checked at the Friday lock (C).
+
+**Friday lock (C), 2026-12-04, about 1:45 PM Pacific: QB re-check, no changes.**
+- Picks stand: Deshawn Purdie (Liberty) and Caden Creel (Jacksonville State),
+  no injury news (A Sea of Red preview, Dec 3); Blake Baker (Louisiana Tech) and
+  Max Johnson (Georgia Southern), no injury news (SportsBettingDime, Dec 4);
+  Devon Dampier "healthy now" (Morgan Scalley) and Thomas Castellanos the
+  starter, no injury news (AP, Dec 3).
+- San Diego State at Boise State stays a no-pick: Stone Saunders expected to
+  start but Jayden Denegal "could also" play; still not announced by the team
+  (Bronco Breakdown, Dec 3).
+- North Dakota State at New Mexico stays a no-pick: Nathan Hayes questionable
+  on the Mountain West availability report (RotoWire, Dec 2), says he's "ready
+  to go," NDSU to check him in warmups (Heavy, Dec 4), not confirmed; New
+  Mexico's starter still not named in the sources reached.
 
 ## College Prompt Football framework (built 2026-10-11)
 
