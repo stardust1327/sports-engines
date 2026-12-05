@@ -4119,6 +4119,74 @@ State's Caden Creel or Utah's Devon Dampier. Re-checked at the Friday lock (C).
   to go," NDSU to check him in warmups (Heavy, Dec 4), not confirmed; New
   Mexico's starter still not named in the sources reached.
 
+### Results, graded at check-in D, 2026-12-05 about 6:45 AM Pacific
+
+All 5 games final. `results/grade_picks.py` -> `cfb_2026-12-04_graded.csv`,
+`prompt_cfb_2026-12-04_graded.csv`. 2 no-picks in both models, kept off the
+record.
+
+| Model | Record | 70%+ | 60-70% | Under 60% |
+|---|---|---|---|---|
+| Engine (official) | **2-1** | 1-1 | 1-0 | 0-0 |
+| Framework | 2-1 | 1-1 | 1-0 | 0-0 |
+
+- Utah 34-33 over Texas Tech and Georgia Southern 41-17 over Louisiana Tech
+  (both models W); Jacksonville State 20-17 at Liberty (both models L, engine
+  84%).
+- Off the record (no-pick leans): engine Boise State (87%, won 28-17) and New
+  Mexico (75%, won 30-27).
+
+## College football Saturday 2026-12-05, conference title games (check-in D, engine and framework)
+
+Engine first run straight into `results/` (`cfb/run.py --date 2026-12-05`), QB
+check, then the engine re-run with the no-picks into `/tmp/rerun` and merged
+(`merge_rerun.py`); framework first run with the no-picks straight into
+`results/`. About 6:40-7:05 AM Pacific. Conference championship games (not
+bowls or playoff), run as regular-season games with the locked method, as on
+12-04.
+
+| Game (Phoenix kickoff) | Engine (official) | Framework |
+|---|---|---|
+| Wake Forest vs Miami (ACC, Charlotte, 10:00 AM) | Wake Forest 51% | Wake Forest 58% (32-28) |
+| Toledo vs Buffalo (MAC, Detroit, 10:00 AM) | Toledo 80% | Toledo 84% (33-17) |
+| Texas vs Georgia (SEC, Atlanta, 2:00 PM) | Georgia 73% | Georgia 84% (31-15) |
+
+The models agree on all 3. Engine 70%+ (act on): Toledo, Georgia. Wake Forest
+is a coin flip (pass).
+
+No pick (both), 2 games:
+- UCLA vs Indiana (Big Ten, Indianapolis, 6:00 PM): Nico Iamaleava (torn ACL,
+  regular starter) out for the season, listed out on the Big Ten availability
+  report (247Sports, Dec 3); Ty Dieffenbach, the fill-in, starts (8th straight,
+  off the report); regular starter out. Off record: engine Indiana 64%,
+  framework Indiana 62%.
+- North Texas at UTSA (American, 6:00 PM): Tayven Jackson (broken collarbone,
+  regular starter) not cleared, a game-time decision (ESPN's Pete Thamel via
+  RotoWire, Dec 4); WR James Tyre expected to start again; starter not
+  confirmed. Off record: engine UTSA 57%, framework UTSA 51%.
+
+QB check:
+- UCLA is kept a no-pick as it has been every game since Iamaleava's injury
+  (Illinois, Minnesota, Michigan, USC). Dieffenbach now leads UCLA in attempts
+  (the models flag SPLIT only), so this is the same open question as Central
+  Michigan / Angel Flores on 11-17 (Buffalo and Clemson kept picks on the other
+  reading). **Owner's call**; on the other reading the pick would be Indiana
+  (engine 64%, framework 62%), and Josh Hoover is confirmed below.
+- Picks stand: Indiana (SPLIT): Josh Hoover started vs Purdue, "close to 100
+  percent" (Cignetti, Nov 29; ClutchPoints), expected to start (AP via TSN, Dec
+  1), no Indiana QB on the Big Ten availability report (247Sports, Dec 3). Wake
+  Forest (SPLIT): Gio Lopez (undisclosed) probable on the first ACC report (SI,
+  Dec 3), then off the injury report and "will be in uniform" (RotoWire, Dec 4).
+  Buffalo (SPLIT): Jason Wright, 11 straight starts, season leader (Elijah
+  Holmes out for the season since September, as on 11-17); no injury news
+  (TheSpread, Dec 5). Miami's Darian Mensah, Toledo's John Alan Richter: no
+  injury news. Georgia's Gunner Stockton and Texas's Arch Manning: no QB on
+  either SEC availability report (Yahoo, Dec 4).
+
+**For check-in E (11:50 AM):** Indiana-UCLA (Big Ten 2-hour report) and
+North Texas-UTSA (Tayven Jackson game-time call; stays a no-pick unless he is
+confirmed as the starter), plus late QB news for Georgia and Texas.
+
 ## College Prompt Football framework (built 2026-10-11)
 
 `prompt_football/cfb.py`: the owner's five criteria and weights, built the same

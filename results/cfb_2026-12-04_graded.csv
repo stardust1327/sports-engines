@@ -1,0 +1,6 @@
+game_id,away,home,away_score,home_score,final,status,reason,pick,pick_prob,result
+401869535,Jacksonville State,Liberty,20,17,True,PICK,,Liberty,0.838120919536463,L
+401869546,Louisiana Tech,Georgia Southern,17,41,True,PICK,,Georgia Southern,0.6510241676885066,W
+401869533,Texas Tech,Utah,33,34,True,PICK,,Utah,0.7536771644077276,W
+401869542,San Diego State,Boise State,17,28,True,NO PICK,"QB changed: Stone Saunders has started since Jayden Denegal's ankle injury (Oct 17); Denegal cleared and Saunders reported to keep the job (Idaho Press, Nov 18), not announced by the team; starter not confirmed",,,
+401874049,North Dakota State,New Mexico,27,30,True,NO PICK,"Nathan Hayes (regular starter, injury) missed the last game; Preston Brown made his first start; Tim Polasek 'optimistic' Hayes is ready for this game (ByteWire citing InForum, Nov 28), not confirmed. Also New Mexico: QB changed (Luke Moga started the last 2 after Toa Fa'avae started 9), reason not given, starter for this game not named (golobos.com, Nov 21 and 30)",,,
