@@ -4187,6 +4187,15 @@ QB check:
 North Texas-UTSA (Tayven Jackson game-time call; stays a no-pick unless he is
 confirmed as the starter), plus late QB news for Georgia and Texas.
 
+Check-in E (11:50 AM PT), no changes:
+- Georgia-Texas (1 PM PT): no QB on the SEC reports (Yahoo, Dec 4; AJC/DawgNation
+  Friday report); no QB news on game day (Athlon via Yahoo, Dec 5). The
+  90-minute report wasn't found yet. Georgia pick stands.
+- North Texas-UTSA (5 PM PT): Tayven Jackson still not cleared, decision "up to
+  game-time" (Thamel via Yahoo, Dec 5 16:21 UTC). Stays a no-pick.
+- Indiana-UCLA (5 PM PT): stays a no-pick (Iamaleava out). The Big Ten 2-hour
+  report comes after this check (about 3 PM PT); no new Hoover news.
+
 ## College Prompt Football framework (built 2026-10-11)
 
 `prompt_football/cfb.py`: the owner's five criteria and weights, built the same
