@@ -1929,6 +1929,41 @@ injury news found.
 only if he's confirmed) and Herbert's protocol clearance (same), plus early
 inactives for every picked team. Monday (G): Prescott and Darnold.
 
+**Sunday check (F), 2026-12-06, about 8:40-9:00 AM Pacific. Two picks back.**
+Both models re-run into `/tmp/rerun` without the Falcons and Chargers no-picks
+(engine for 12-06 and 12-07; framework with `--refresh`, `--starter "SF=Brock
+Purdy"` and `--starter "LAC=Justin Herbert"`, its default for the Chargers being
+the last starter, DJ Uiagalelei) and merged with `merge_rerun.py` (13 games
+refreshed in each file; only these two changed). Pushed before the 10:00 AM
+Pacific kickoffs.
+
+- **Lions at Falcons: pick back in both models (Lions).** Michael Penix Jr. is
+  active: not on the Falcons' inactive list (atlantafalcons.com Week 13
+  inactives, Dec 6; Jack Strand the inactive third QB) and expected to start, his
+  Friday MRI "apparently showed no concerning damage" (Ian Rapoport via NFL.com,
+  Dec 6). Engine Lions 67.5% (lean), framework Lions 63.7%.
+- **Chargers at Buccaneers: pick back in both models (Buccaneers).** Justin
+  Herbert cleared the concussion protocol and will start (Ian Rapoport and Adam
+  Schefter via NFL.com, Dec 5); not on the Chargers' inactive list (Jake
+  Browning the inactive third QB; buccaneers.com inactives, Dec 6). Engine
+  Buccaneers 74.5% (act on), framework 77.4%.
+- 49ers at Giants, pick stands: Brock Purdy was listed questionable Friday
+  evening for a non-injury reason (did not travel with the team, personal
+  reasons), flew out a day later and the designation was removed; he starts
+  (Yahoo, Dec 5-6). Not on the 49ers' inactive list (Kurtis Rourke the inactive
+  QB; 49ersWebzone, Dec 6).
+- Bengals at Browns stays a no-pick (Watson out); Joe Burrow still listed
+  questionable on game day (CBS Sports, Dec 6), which doesn't change it.
+- No other QB news found for the picked teams (Lawrence, Williams, Daniels,
+  Ward, Goff, McCarthy, Mayfield; late games Young, Cousins, Stroud, Rudolph;
+  Monday Darnold "will start", Prescott no news).
+
+Week 13 engine picks now: Rams (final), 49ers 71.3%, Buccaneers 74.5%, Lions
+67.5%, Jaguars 59.6%, Commanders 57.2%, Vikings 54.7%, Texans 63.2% (framework
+Steelers, split), Seahawks 62.4%. No pick (both), 5 games: Bengals at Browns,
+Packers at Saints, Dolphins at Broncos, Eagles at Cardinals, Bills at Patriots
+(reasons as at the Friday lock). PDF: `results/report_2026-12-06_F.pdf`.
+
 ## College football midweek, 2026-10-13 to 10-16 (engine and framework)
 
 Engine files: `cfb_2026-10-13_picks.csv` through `cfb_2026-10-16_picks.csv`.
@@ -4195,6 +4230,22 @@ Check-in E (11:50 AM PT), no changes:
   game-time" (Thamel via Yahoo, Dec 5 16:21 UTC). Stays a no-pick.
 - Indiana-UCLA (5 PM PT): stays a no-pick (Iamaleava out). The Big Ten 2-hour
   report comes after this check (about 3 PM PT); no new Hoover news.
+
+### Results, graded at the Sunday check (F), 2026-12-06 about 8:45 AM Pacific
+
+All 5 games final. `results/grade_picks.py` -> `cfb_2026-12-05_graded.csv`,
+`prompt_cfb_2026-12-05_graded.csv`. 2 no-picks in both models, kept off the
+record.
+
+| Model | Record | 70%+ | 60-70% | Under 60% |
+|---|---|---|---|---|
+| Engine (official) | **3-0** | 2-0 | 0-0 | 1-0 |
+| Framework | 3-0 | 2-0 | 0-0 | 1-0 |
+
+- Wake Forest 34-31 over Miami, Toledo 17-16 over Buffalo, Georgia 34-17 over
+  Texas (both models W).
+- Off the record (no-pick leans): Indiana 31-21 over UCLA (engine 64%, framework
+  62%, both W); UTSA 39-38 over North Texas (engine 57%, framework 51%, both W).
 
 ## College Prompt Football framework (built 2026-10-11)
 
