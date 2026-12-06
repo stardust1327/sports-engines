@@ -1,0 +1,6 @@
+game_id,away,home,away_score,home_score,final,status,reason,pick,pick_prob,result
+401869545,Texas,Georgia,17,34,True,PICK,,Georgia,0.8377,W
+401869536,Toledo,Buffalo,17,16,True,PICK,,Toledo,0.8354,W
+401858318,Wake Forest,Miami,34,31,True,PICK,,Wake Forest,0.5832,W
+401869534,UCLA,Indiana,21,31,True,NO PICK,"Nico Iamaleava (torn ACL, regular starter) out for the season, listed out on the Big Ten availability report (247Sports, Dec 3); Ty Dieffenbach, the fill-in, starts (8th straight, off the report); regular starter out",,,
+401869532,North Texas,UTSA,38,39,True,NO PICK,"Tayven Jackson (broken collarbone, regular starter) not cleared, a game-time decision (ESPN's Pete Thamel via RotoWire, Dec 4); WR James Tyre expected to start again; starter not confirmed",,,
