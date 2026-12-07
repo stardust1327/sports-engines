@@ -4359,6 +4359,20 @@ regular starter and the last starter. The official inactive lists weren't
 reachable before this check (Bleacher Nation's inactives page failed to load; no
 other page had them); no page lists either QB as out or inactive.
 
+NFL Week 13, Monday-night check (check-in G, Dec 7, about 3:50 PM Pacific),
+Cowboys at Seahawks: no change; the pick stands in both models (engine Seahawks
+62.4%, framework Seahawks 58.1%). Cowboys inactives (WR Mingo, WR Turpin, TE
+Ferguson, OL Klein, CB Moore, LB Barham; AtoZ Sports, Dec 7, 6:47 PM ET) don't
+include Dak Prescott, who carries no game designation on the final report
+(Seahawks.com Week 13 injury report, Dec 5; NFL.com injuries). Seahawks: Sam
+Darnold stays the starter (Mike Macdonald, ESPN, Nov 30; reaffirmed after Drew
+Lock's season-ending elbow surgery, Yahoo, Dec 7), no QB on the final report,
+and the Seahawks' inactives post lists Nick Mullens as the emergency third QB
+(AtoZ Sports, Dec 7), with Jalen Milroe the backup. Seahawks' SPLIT flag:
+Darnold is the season leader and last starter. The Seahawks' full inactive list
+itself wasn't reachable (Legion Report blocked, Seattle Times failed to load);
+no page lists Darnold as out or inactive.
+
 **Midweek check (B), Wednesday 2026-11-25, about 3:50 PM Pacific.** No pick changes.
 No college games today (Thursday's one game is checked tomorrow).
 - NFL Wednesday, Packers at Rams (5:00 PM Pacific): Jordan Love isn't on the
