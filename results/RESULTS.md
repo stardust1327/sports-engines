@@ -1964,6 +1964,108 @@ Steelers, split), Seahawks 62.4%. No pick (both), 5 games: Bengals at Browns,
 Packers at Saints, Dolphins at Broncos, Eagles at Cardinals, Bills at Patriots
 (reasons as at the Friday lock). PDF: `results/report_2026-12-06_F.pdf`.
 
+**Monday night check (G), 2026-12-07: no change** (per its commit: Dak Prescott
+and Sam Darnold confirmed; Seahawks pick stood).
+
+### 2026 Week 13 final (Tuesday run, 2026-12-08)
+
+All 14 games final. Graded with `nfl_cfbmethod/grade.py --season 2026 --week 13`
+(engine) and `results/grade_picks.py` (framework). **Engine (official) 5-4,
+framework 6-3** (5 no-picks; no ties). Wins in both: Buccaneers (20-12 over the
+Chargers), 49ers (33-23 at the Giants), Lions (20-12 at Atlanta), Vikings (30-17
+over the Panthers), Seahawks (36-10 over the Cowboys). Losses in both: Rams
+(10-17 vs the Chiefs), Jaguars (9-27 at Chicago), Commanders (20-27 at
+Tennessee). The one split went to the framework: Steelers 13-10 over the
+Texans. Season (logged picks): engine 55-38-1, framework 64-29-1.
+- Closing-line check (Week 13, 9 games): closing-line favorite 6-3; Brier engine
+  0.2294, close 0.1707; engine picked the market underdog once (0-1); 5+ points
+  more confident than the close 0-3 (-3.00 units). All graded weeks (94 games):
+  engine 55-38-1, closing-line favorite 66-27-1; Brier 0.2361 vs 0.1960; market
+  underdog 2-13; 5+ points more confident than the close 10-21 (-14.82 units).
+- Off the record (no picks): engine 2-3 (Broncos, Cardinals won; Bengals,
+  Saints, Bills lost); framework 2-3 (Broncos, Packers won; Bills, Bengals,
+  Eagles lost). Running NFL total (`nopick_leans.py`): engine 23-11, framework
+  21-13.
+
+### 2026 Week 14 (Tuesday run, 2026-12-08)
+
+Both models' first run of the week, straight into `results/`, about 7:15-8:00 AM
+Pacific: engine for 2026-12-10, 12-13 and 12-14; framework with the engine's
+`_qbs.csv` (no `--refresh`; the Friday lock refreshes). No-picks applied to both
+with `set_nopick.py`. No `--starter` needed: every picked team's expected starter
+is its last starter. Engine backtest with today's data: 960-562 (70%+ 273-96,
+60-70% 303-160, under 60% 384-306); 2026 out of sample 89-54. Framework backtest
+561-332 (Brier 0.2230); 2026 out of sample 94-50. Bye: Cowboys, Cardinals.
+
+| Game (Phoenix kickoff) | Engine (official) | Framework |
+|---|---|---|
+| Chiefs at Bengals (Sun 11:00 AM) | Chiefs 62.4% | Chiefs 59.7% (26-23) |
+| Titans at Lions (11:00 AM) | Lions 84.8% | Lions 78.2% (30-20) |
+| Broncos at Jets (11:00 AM) | Broncos 61.4% | Broncos 59.0% (25-22) |
+| Chargers at Raiders (2:05 PM) | **Chargers 56.2%** | **Raiders 57.4% (24-22)** |
+| Rams at 49ers (2:25 PM) | 49ers 50.8% | 49ers 61.8% (26-22) |
+| Giants at Seahawks (2:25 PM) | Seahawks 77.0% | Seahawks 70.5% (26-19) |
+| Bills at Packers (6:20 PM) | Bills 62.3% | Bills 68.2% (27-21) |
+| Steelers at Jaguars (Mon 6:15 PM) | Jaguars 76.4% | Jaguars 64.2% (24-20) |
+
+The models agree on 7 of 8 picks; split on Chargers at Raiders. Act on (70%+):
+Lions, Seahawks, Jaguars. Leans (60-70%, both agree): Chiefs, Bills, Broncos.
+
+No pick (both), 7 games:
+- Vikings at Patriots (Thu): Drake Maye (fractured right fibula) on injured
+  reserve, likely out for the season (Adam Schefter via DraftKings Network, Dec
+  8); Tommy DeVito starts.
+- Falcons at Browns: Michael Penix Jr. (left throwing shoulder) hurt on the first
+  series in Week 13; MRI Monday, team getting more opinions before a timeline;
+  Andy Dalton in line to start (DraftKings Network, Dec 8). Also Deshaun Watson
+  (left knee) out for the season; Shedeur Sanders starts.
+- Bears at Dolphins: Malik Willis (groin/core) on injured reserve; practice
+  window expected to open Wednesday as a limited participant, return not
+  confirmed; Kyle McCord starts if he isn't activated (Jeff Hafley via
+  DraftKings Network, Dec 8).
+- Colts at Eagles: Jalen Hurts (calf; blood clots) on injured reserve, out for
+  the season; Joe Milton starts. (Colts: Anthony Richardson named the starter
+  for the rest of the season, Shane Steichen via Yahoo, Dec 7.)
+- Texans at Commanders: Jayden Daniels (left ankle sprain) left Week 13 after
+  nine snaps; X-rays normal, expected to practice Wednesday with a chance to play
+  (Dan Quinn via Yahoo, Dec 7); starter not confirmed, Marcus Mariota next.
+- Saints at Panthers: Tyler Shough (right shoulder, AC joint sprain) inactive in
+  Week 13, out "a few weeks, at least" (Mike Garafolo via DraftKings Network,
+  Dec 8); Spencer Rattler starts.
+- Buccaneers at Ravens: Lamar Jackson (right thumb, surgery) on injured reserve,
+  "a chance" he returns in Week 16 (Dan Graziano via DraftKings Network, Dec 8);
+  Jacoby Brissett starts.
+
+Off the record: engine Patriots 60.1%, Browns 61.3%, Bears 77.3%, Colts 52.8%,
+Texans 61.2%, Panthers 54.0%, Ravens 52.0%.
+
+QB check (news Dec 6-8; statuses aren't out yet):
+- Rams: Matthew Stafford (right shoulder) took a hard hit in Week 13 but didn't
+  miss a snap, no tests done, expects to play (Sarah Barshop via DraftKings
+  Network, Dec 8). Not in doubt by the news; pick stands, re-check Friday.
+- Bears: Caleb Williams (finger) practiced fully and played without limits in
+  Week 13 (DraftKings Network, Dec 8). Game is a no-pick anyway (Dolphins).
+- Steelers (CHANGE): Mason Rudolph the starter by coaching decision. Raiders
+  (CHANGE): Fernando Mendoza the starter going forward (bye in Week 13; no
+  injury news). Picks stand.
+- SPLIT with the last starter playing and no injury news, picks stand: Chargers
+  (Herbert), 49ers (Purdy), Giants (McCarthy), Seahawks (Darnold, LOW ATTEMPTS;
+  Drew Lock out for the season, Jalen Milroe the backup).
+- Other picked teams, no QB injury news found: Mahomes, Burrow (active and
+  started Week 13 on the sprained ankle, NBC Sports, Dec 6), Goff, Ward, Nix,
+  Geno Smith, Allen, Love, Lawrence.
+
+College: no FBS games Tuesday-Friday this week. Next: Army-Navy on Saturday
+12-12 (check-in D). Bowl games start Tuesday 12-15: postseason isn't set up yet,
+so the owner is asked before the first postseason run.
+
+**For the next check-ins:** Wednesday (B): Vikings-Patriots statuses (the game
+stays a no-pick while Maye is out); Daniels, Penix and Willis practice reports.
+Thursday (B): Thursday inactives. Friday lock (C): the Commanders game comes back
+only if Daniels is confirmed, the Dolphins game only if Willis is activated and
+confirmed, the Falcons game stays a no-pick while Watson is out. Monday's
+statuses (Steelers-Jaguars) come Saturday (final word at G).
+
 ## College football midweek, 2026-10-13 to 10-16 (engine and framework)
 
 Engine files: `cfb_2026-10-13_picks.csv` through `cfb_2026-10-16_picks.csv`.

@@ -1,0 +1,15 @@
+season,week,game_id,away,home,away_score,home_score,winner,status,reason,pick,pick_prob,p_home,result,home_moneyline,away_moneyline,market_p_home,market_p_pick,home_win,edge_vs_close
+2026,13,401873096,Chiefs,Rams,17,10,Chiefs,PICK,,Rams,0.6178471084408579,0.6178471084408579,L,-118.0,100.0,0.5198237885462554,0.5198237885462554,0,0.09802331989460245
+2026,13,401873098,Lions,Falcons,20,12,Lions,PICK,,Lions,0.6747927082372454,0.3252072917627547,W,258.0,-318.0,0.2685615892678163,0.7314384107321836,0,-0.05664570249493828
+2026,13,401873100,Jaguars,Bears,9,27,Bears,PICK,,Jaguars,0.5962102749880103,0.4037897250119897,L,-173.0,145.0,0.6082370668006027,0.39176293319939726,1,0.204447341788613
+2026,13,401873097,Bengals,Browns,10,27,Browns,NO PICK,"Deshaun Watson (left knee) out for the season (Yahoo, Nov 30); Shedeur Sanders starts (Todd Monken via DraftKings Network, Dec 1). Also Bengals: Joe Burrow (ankle) questionable, Zac Taylor expects him to play (NFL.com, Dec 4)",,,0.3751020009888448,,280.0,-349.0,0.2529292474087427,,1,
+2026,13,401873102,Commanders,Titans,20,27,Titans,PICK,,Commanders,0.5721113296063576,0.4278886703936423,L,173.0,-207.0,0.3520198140142872,0.6479801859857128,1,-0.07586885637935525
+2026,13,401873099,Packers,Saints,33,20,Packers,NO PICK,"Tyler Shough (right shoulder) ruled out; Spencer Rattler starts (Kellen Moore via NFL.com, Dec 4)",,,0.5129029201929867,,244.0,-300.0,0.27932960893854747,,0,
+2026,13,401873095,49ers,Giants,33,23,49ers,PICK,,49ers,0.7132141281530407,0.2867858718469592,W,284.0,-354.0,0.2503639652358054,0.7496360347641946,0,-0.036421906611153854
+2026,13,401873101,Chargers,Buccaneers,12,20,Buccaneers,PICK,,Buccaneers,0.7445902395282383,0.7445902395282383,W,-284.0,232.0,0.7105993006149764,0.7105993006149764,1,0.03399093891326188
+2026,13,401873103,Dolphins,Broncos,10,41,Broncos,NO PICK,"Malik Willis (groin) on injured reserve; Jeff Hafley 'not sure' he'll be ready to come off IR after this game (Heavy, Nov 30); Kyle McCord starts",,,0.7657212450379739,,-1940.0,1020.0,0.9141703130259172,,1,
+2026,13,401873104,Eagles,Cardinals,38,39,Cardinals,NO PICK,"Jalen Hurts (blood clots) out for the season; Joe Milton starts. Also Cardinals: Carson Beck (back) ruled out, Kedon Slovis starts (Mike LaFleur via NFL.com, Dec 4)",,,0.5652839770234607,,174.0,-209.0,0.35047523988839235,,1,
+2026,13,401873106,Panthers,Vikings,17,30,Vikings,PICK,,Vikings,0.5466206374315453,0.5466206374315453,W,-293.0,239.0,0.7165054426626848,0.7165054426626848,1,-0.16988480523113947
+2026,13,401873105,Bills,Patriots,24,26,Patriots,NO PICK,"Drake Maye (fractured right fibula) out, likely for the season (Adam Schefter via DraftKings Network, Dec 1), ruled out Dec 4 (NFL.com); Tommy DeVito starts",,,0.450200579656326,,358.0,-462.0,0.2098612376585162,,1,
+2026,13,401873107,Texans,Steelers,10,13,Steelers,PICK,,Texans,0.6323040285642587,0.3676959714357413,L,110.0,-130.0,0.4572564612326044,0.5427435387673956,1,0.08956048979686315
+2026,13,401873108,Cowboys,Seahawks,10,36,Seahawks,PICK,,Seahawks,0.6241083274190479,0.6241083274190479,W,-249.0,205.0,0.6851459244891515,0.6851459244891515,1,-0.06103759707010359
