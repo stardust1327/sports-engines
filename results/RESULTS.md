@@ -2066,6 +2066,70 @@ only if Daniels is confirmed, the Dolphins game only if Willis is activated and
 confirmed, the Falcons game stays a no-pick while Watson is out. Monday's
 statuses (Steelers-Jaguars) come Saturday (final word at G).
 
+**Friday lock (C), 2026-12-11, about 1:40-2:40 PM Pacific: Week 14 picks
+locked Friday.** Both models re-run into `/tmp/rerun` with the current no-picks
+(engine for 12-13 and 12-14; framework with `--refresh` and `--starter
+"WAS=Jayden Daniels"`) and merged with `merge_rerun.py` (14 games refreshed in
+each file; the Thursday game, Vikings at Patriots, was final and left as logged
+as a no-pick). Engine backtest 966-556 (70%+ 274-92); 2026 out of sample 89-54.
+Framework backtest 561-332 (Brier 0.2230); 2026 out of sample 95-50. No
+college games today (Friday).
+
+| Game (Phoenix kickoff) | Engine (official) | Framework |
+|---|---|---|
+| Chiefs at Bengals (Sun 11:00 AM) | Chiefs 62.5% | Chiefs 59.7% (26-23) |
+| Titans at Lions (11:00 AM) | Lions 84.5% | Lions 78.2% (30-20) |
+| Broncos at Jets (11:00 AM) | Broncos 61.2% | Broncos 59.0% (25-22) |
+| Texans at Commanders (11:00 AM) | Texans 61.0% | Texans 59.5% (25-22) |
+| Chargers at Raiders (2:05 PM) | **Chargers 56.3%** | **Raiders 57.4% (24-22)** |
+| Rams at 49ers (2:25 PM) | 49ers 50.5% | 49ers 61.8% (26-22) |
+| Giants at Seahawks (2:25 PM) | Seahawks 76.8% | Seahawks 70.8% (26-19) |
+| Bills at Packers (6:20 PM) | Bills 62.4% | Bills 68.2% (27-21) |
+| Steelers at Jaguars (Mon 6:15 PM) | Jaguars 75.9% | Jaguars 64.2% (24-20) |
+
+Changes:
+- **Texans at Commanders: pick back in both models (Texans).** Jayden Daniels
+  (ankle) full practice Thursday and Friday, no game designation (Commanders.com
+  game status, Dec 11; "will operate without limitation", Yahoo, Dec 11). C.J.
+  Stroud isn't on the Texans report (Texans report, Dec 10). Framework re-run
+  with `--starter "WAS=Jayden Daniels"` (its default was the last starter, Marcus
+  Mariota). Engine Texans 61.0%, framework 59.5%: models agree.
+- Win chances moved slightly with the refreshed data; no other pick changed
+  side. Still split on Chargers at Raiders.
+
+No pick (both), 6 games (5 still to play), reasons updated where the Friday
+reports added news:
+- Vikings at Patriots (Thu, final): Drake Maye on injured reserve; Tommy DeVito
+  started. Left as logged.
+- Falcons at Browns: Michael Penix Jr. (left throwing shoulder, AC joint) placed
+  on injured reserve (Dec 10); Andy Dalton starts. Also Deshaun Watson (left
+  knee) out for the season; Shedeur Sanders starts.
+- Bears at Dolphins: Malik Willis (groin) still on injured reserve, listed
+  questionable on Friday's report and not yet activated (Dolphins injury report,
+  NBC Sports, Dec 11); Kyle McCord starts if he isn't activated.
+- Colts at Eagles: Jalen Hurts on injured reserve, out for the season; Joe Milton
+  starts.
+- Saints at Panthers: Tyler Shough (right shoulder) ruled out, did not practice
+  all week (Saints injury report, Dec 11); Spencer Rattler starts.
+- Buccaneers at Ravens: Lamar Jackson (right thumb) on injured reserve; Jacoby
+  Brissett starts.
+
+Off the record: engine Browns 61.1%, Bears 77.4%, Colts 52.3%, Panthers 54.2%,
+Ravens 52.0%; framework Browns 61%, Bears 83%, Colts 51%, Panthers 60%, Ravens
+51%. PDF: `results/report_2026-12-11_C.pdf`.
+
+QB check, Friday reports (Dec 11): Joe Burrow (ankle, ribs) full Thursday and
+Friday, no game designation (Yahoo, Dec 11); Patrick Mahomes (knee, elbow) full
+Wednesday and Thursday (Chiefs report, Dec 10); Matthew Stafford (right elbow)
+full Wednesday and Thursday with no designation posted (Rams report; "full
+participant for the second straight day", Yahoo, Dec 11); Bryce Young full all
+week, no designation (Saints report, Dec 11); no QB on the Packers or Bills
+reports (Packers.com, Dec 11); no QB injury news for Herbert, Mendoza, McCarthy,
+Darnold, Purdy (Mac Jones, ankle, is the only 49ers QB on the report), Goff,
+Ward, Nix, Geno Smith or Allen. Steelers (CHANGE): Mason Rudolph remains the
+starter by coaching decision. Monday (statuses Saturday, final word at G): no
+injury news for Rudolph or Trevor Lawrence.
+
 ## College football midweek, 2026-10-13 to 10-16 (engine and framework)
 
 Engine files: `cfb_2026-10-13_picks.csv` through `cfb_2026-10-16_picks.csv`.
