@@ -4413,6 +4413,38 @@ record.
 - Off the record (no-pick leans): Indiana 31-21 over UCLA (engine 64%, framework
   62%, both W); UTSA 39-38 over North Texas (engine 57%, framework 51%, both W).
 
+## College football Saturday 2026-12-12, Army-Navy (check-in D, engine and framework)
+
+Engine first run straight into `results/` (`cfb/run.py --date 2026-12-12`), QB
+check, framework first run straight into `results/`. No no-picks, so no engine
+re-run was needed. About 6:40-7:10 AM Pacific. Army-Navy is a regular-season
+game (not a bowl), run with the locked method. No midweek college games this
+week, so nothing to grade at this check.
+
+| Game (Phoenix kickoff) | Engine (official) | Framework |
+|---|---|---|
+| Navy vs Army (MetLife Stadium, neutral, 1:00 PM) | **Navy 62%** | **Army 51%** (34-33) |
+
+The models split. Engine Navy 62% is a lean only if both models agree, so with
+the split it's a pass on the "What to act on" page. No 70%+ picks today.
+
+No pick: none.
+
+QB check (both teams flagged LOW ATTEMPTS, option offenses; Navy also SPLIT):
+- Army: Cale Hellums has started all 11 games and is the season leader; no
+  injury news (CBS Sports and We Are The Mighty previews, Dec 11; WXSM, Dec 9:
+  the only Army player listed out is DB Stephen Nnadozie). Pick stands.
+- Navy (SPLIT): Jackson Gutierrez took over after Braxton Woodson's early-season
+  injury at Florida Atlantic, has started every game since and leads the team in
+  attempts; Navy's own site says he is "about to make his ninth start" against
+  Army and "has avoided a serious injury this season" (navysports.com, Dec 10).
+  SPLIT alone with the season leader starting: pick stands, as at every check
+  since October.
+
+**For check-in E (11:50 AM):** late QB news for Hellums and Gutierrez (noon PT
+kickoff). Bowl games start Tuesday 12-15: postseason isn't set up, so the owner
+is asked before the first postseason run.
+
 ## College Prompt Football framework (built 2026-10-11)
 
 `prompt_football/cfb.py`: the owner's five criteria and weights, built the same

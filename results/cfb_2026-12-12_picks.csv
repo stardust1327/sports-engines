@@ -1,0 +1,2 @@
+game_id,kickoff_utc,state,away_id,home_id,away_name,home_name,neutral,venue,home_plays,away_plays,net_epa,net_sr,is_home,p_home,pick,pick_prob,status,reason,kickoff
+401862844,2026-12-12T20:00Z,pre,2426,349,Navy,Army,True,MetLife Stadium,646,707,-0.005475133105926455,-0.06930504900995613,0.0,0.3841740673779988,Navy,0.6158259326220012,PICK,,Sat 1:00 PM
