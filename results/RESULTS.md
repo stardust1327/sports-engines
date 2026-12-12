@@ -4445,6 +4445,12 @@ QB check (both teams flagged LOW ATTEMPTS, option offenses; Navy also SPLIT):
 kickoff). Bowl games start Tuesday 12-15: postseason isn't set up, so the owner
 is asked before the first postseason run.
 
+Saturday afternoon check (E), about 11:50 AM Pacific: Army-Navy QBs re-checked.
+No late scratch or injury news for Cale Hellums (Army) or Jackson Gutierrez
+(Navy); a live page at 12:00 PM ET said neither team had anyone on the injury
+report before kickoff (VAVEL live updates, Dec 12). Picks stand (engine Navy
+62%, framework Army 51%); no new no-picks, nothing re-run.
+
 ## College Prompt Football framework (built 2026-10-11)
 
 `prompt_football/cfb.py`: the owner's five criteria and weights, built the same
