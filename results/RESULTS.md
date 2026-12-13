@@ -2130,6 +2130,31 @@ Ward, Nix, Geno Smith or Allen. Steelers (CHANGE): Mason Rudolph remains the
 starter by coaching decision. Monday (statuses Saturday, final word at G): no
 injury news for Rudolph or Trevor Lawrence.
 
+**Sunday check (F), 2026-12-13, about 8:40-9:10 AM Pacific: no pick changes.**
+Nothing re-run; no PDF.
+- Early games (10:00 AM Pacific): Jayden Daniels and Joe Burrow listed active
+  (theScore Week 14 inactives, Dec 13). Patrick Mahomes: no game designation,
+  full practice all week (Yahoo, Dec 13, 7:30 AM ET); Bengals and Chiefs
+  inactives name no QB (AtoZ Sports, Dec 13, 11:36 AM ET). Goff, Ward, Nix, Geno
+  Smith, Stroud: no QB on the Lions, Titans, Broncos, Jets or Texans final
+  reports (the only QB with a game designation league-wide was Malik Willis,
+  questionable; Fantasy Six Pack final injury report, Dec 12; ESPN injuries,
+  Dec 12) and no Sunday news of a change. The full official inactive lists for
+  Lions-Titans, Broncos-Jets and Texans-Commanders weren't reachable at this
+  check (Mile High Report blocked; other pages were from earlier seasons); no
+  page lists any of those QBs as out or inactive. Picks stand: Chiefs, Lions,
+  Broncos, Texans.
+- No-picks stay in both models with their logged reasons; none was a
+  questionable-only no-pick. Bears at Dolphins: Malik Willis (groin) not
+  activated from injured reserve; Kyle McCord starts (Yahoo; FantasyPros, Dec
+  12-13). Falcons (Penix on IR, Dalton starts), Eagles (Hurts IR, Milton starts),
+  Saints (Shough inactive/out, Rattler starts; FantasyPros inactives), Ravens
+  (Jackson IR, Brissett starts) unchanged.
+- Late and night games: Matthew Stafford "set to play" after practicing all
+  week (Yahoo, Dec 12); no designation or Sunday news for Herbert, Mendoza,
+  Purdy, McCarthy (Jaxson Dart still on IR), Darnold, Allen or Love. Picks stand.
+- Monday (Steelers at Jaguars): no news for Rudolph or Lawrence; final word at G.
+
 ## College football midweek, 2026-10-13 to 10-16 (engine and framework)
 
 Engine files: `cfb_2026-10-13_picks.csv` through `cfb_2026-10-16_picks.csv`.
@@ -4450,6 +4475,21 @@ No late scratch or injury news for Cale Hellums (Army) or Jackson Gutierrez
 (Navy); a live page at 12:00 PM ET said neither team had anyone on the injury
 report before kickoff (VAVEL live updates, Dec 12). Picks stand (engine Navy
 62%, framework Army 51%); no new no-picks, nothing re-run.
+
+### Results, graded at the Sunday check (F), 2026-12-13 about 8:45 AM Pacific
+
+Final: Army 27, Navy 24. `results/grade_picks.py` -> `cfb_2026-12-12_graded.csv`,
+`prompt_cfb_2026-12-12_graded.csv`. No no-picks.
+
+| Model | Record | 70%+ | 60-70% | Under 60% |
+|---|---|---|---|---|
+| Engine (official) | **0-1** | 0-0 | 0-1 | 0-0 |
+| Framework | 1-0 | 0-0 | 0-0 | 1-0 |
+
+- The split went the framework's way (Army 51%); the engine's Navy 62% lost.
+  It was a pass on the "What to act on" page (models split).
+- This was the last regular-season college game. Bowl games start Tuesday
+  12-15: postseason isn't set up, so the owner is asked before any bowl run.
 
 ## College Prompt Football framework (built 2026-10-11)
 
