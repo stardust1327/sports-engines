@@ -4617,6 +4617,19 @@ Darnold is the season leader and last starter. The Seahawks' full inactive list
 itself wasn't reachable (Legion Report blocked, Seattle Times failed to load);
 no page lists Darnold as out or inactive.
 
+NFL Week 14, Monday-night check (check-in G, Dec 14, about 3:50 PM Pacific),
+Steelers at Jaguars: no change; the pick stands in both models (engine Jaguars
+75.9%, framework Jaguars 64.2%). Neither Mason Rudolph nor Trevor Lawrence is
+on the final injury report (Statz injury page, updated Dec 13: Steelers out
+Kent, Sawyer, Echols, Wilson; Jaguars out Parker Washington, Silmon-Craig).
+Lawrence: expected to play after the birth of his son on Tuesday (Sporting
+News via Yahoo, Dec 13); a Dec 14 inactives headline reads "Lawrence is
+active" (MSN; page itself blocked). Steelers (CHANGE): Rudolph remains the
+starter by coaching decision, first on the Week 14 depth chart ahead of Will
+Howard and Drew Allar (Steelers Now gameday page via Yahoo, Dec 14). The full
+official inactive lists weren't reachable (Legion Report blocked; Black and
+Teal's page still "to be updated"); no page lists either QB as out or inactive.
+
 **Midweek check (B), Wednesday 2026-11-25, about 3:50 PM Pacific.** No pick changes.
 No college games today (Thursday's one game is checked tomorrow).
 - NFL Wednesday, Packers at Rams (5:00 PM Pacific): Jordan Love isn't on the
