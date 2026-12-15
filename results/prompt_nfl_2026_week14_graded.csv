@@ -1,0 +1,16 @@
+game_id,away,home,away_score,home_score,final,status,reason,pick,pick_prob,result
+401873111,Bears,Dolphins,29,23,True,NO PICK,"Malik Willis (groin) still on injured reserve, listed questionable on Friday's report and not yet activated (Dolphins injury report, NBC Sports, Dec 11); Kyle McCord starts if he isn't activated",,,
+401873117,Titans,Lions,24,31,True,PICK,,Lions,0.7824,W
+401873121,Giants,Seahawks,10,38,True,PICK,,Seahawks,0.7082,W
+401873122,Bills,Packers,40,37,True,PICK,,Bills,0.6824,W
+401873109,Vikings,Patriots,10,9,True,NO PICK,"Drake Maye (fractured right fibula) on injured reserve, likely out for the season (Adam Schefter via DraftKings Network, Dec 8); Tommy DeVito starts",,,
+401873123,Steelers,Jaguars,9,27,True,PICK,,Jaguars,0.6419,W
+401873120,Rams,49ers,12,27,True,PICK,,49ers,0.6175,W
+401873110,Falcons,Browns,13,27,True,NO PICK,"Michael Penix Jr. (left throwing shoulder, AC joint) placed on injured reserve (Dec 10); Andy Dalton starts. Also Browns: Deshaun Watson (left knee) out for the season; Shedeur Sanders starts",,,
+401873115,Saints,Panthers,35,52,True,NO PICK,"Tyler Shough (right shoulder) ruled out on Friday's report, did not practice all week (Saints injury report, Dec 11); Spencer Rattler starts",,,
+401873119,Chiefs,Bengals,20,30,True,PICK,,Chiefs,0.5968,L
+401873112,Broncos,Jets,24,22,True,PICK,,Broncos,0.5904,W
+401873113,Texans,Commanders,19,22,True,PICK,,Texans,0.5952,L
+401873118,Chargers,Raiders,41,18,True,PICK,,Raiders,0.5736,L
+401873116,Buccaneers,Ravens,33,32,True,NO PICK,"Lamar Jackson (right thumb, surgery) on injured reserve, 'a chance' he returns in Week 16 (Dan Graziano via DraftKings Network, Dec 8); Jacoby Brissett starts",,,
+401873114,Colts,Eagles,27,0,True,NO PICK,"Jalen Hurts (calf; blood clots in leg and lungs) on injured reserve, out for the season; Joe Milton starts (DraftKings Network, Dec 8)",,,

@@ -2155,6 +2155,115 @@ Nothing re-run; no PDF.
   Purdy, McCarthy (Jaxson Dart still on IR), Darnold, Allen or Love. Picks stand.
 - Monday (Steelers at Jaguars): no news for Rudolph or Lawrence; final word at G.
 
+### 2026 Week 14 final (Tuesday run, 2026-12-15)
+
+All 15 games final. Graded with `nfl_cfbmethod/grade.py --season 2026 --week 14`
+(engine) and `results/grade_picks.py` (framework). **Engine (official) 7-2,
+framework 6-3** (6 no-picks; no ties). Wins in both: Lions (31-24 over the
+Titans), Seahawks (38-10 over the Giants), Jaguars (27-9 over the Steelers),
+Bills (40-37 at Green Bay), Broncos (24-22 at the Jets), 49ers (27-12 over the
+Rams). Losses in both: Chiefs (20-30 at Cincinnati), Texans (19-22 at
+Washington). The one split went to the engine: Chargers 41-18 over the Raiders.
+Season (logged picks): engine 62-40-1, framework 70-32-1.
+- Closing-line check (Week 14, 9 games): closing-line favorite 6-3; Brier engine
+  0.1808, close 0.1784; engine picked the market underdog once (1-0); 5+ points
+  more confident than the close 2-1 (+0.78 units). All graded weeks (103 games):
+  engine 62-40-1, closing-line favorite 72-30-1; Brier 0.2312 vs 0.1945; market
+  underdog 3-13; 5+ points more confident than the close 12-22 (-14.04 units).
+- Off the record (no picks): engine 4-2 (Browns, Bears, Colts, Panthers won;
+  Patriots, Ravens lost); framework 5-1 (Browns, Bears, Colts, Panthers, Vikings
+  won; Ravens lost). Running NFL total (`nopick_leans.py`): engine 27-13,
+  framework 26-14.
+
+### 2026 Week 15 (Tuesday run, 2026-12-15)
+
+Both models' first run of the week, about 7:15-8:00 AM Pacific: engine for
+2026-12-17, 12-19, 12-20 and 12-21; framework with the engine's `_qbs.csv` (no
+`--refresh`; the Friday lock refreshes). A trial run went to a scratch folder for
+the QB check; the logged run has the no-picks applied to both. No `--starter`
+needed: every picked team's expected starter is its last starter. Engine backtest
+with today's data: 964-558 (70%+ 277-92, 60-70% 297-166, under 60% 390-300); 2026
+out of sample 100-58. Framework backtest 561-332 (Brier 0.2230); 2026 out of
+sample 105-54. No byes.
+
+| Game (Phoenix kickoff) | Engine (official) | Framework |
+|---|---|---|
+| 49ers at Chargers (Thu 6:15 PM) | 49ers 80.6% | 49ers 86.3% (31-17) |
+| Bears at Bills (Sat 6:20 PM) | Bills 56.3% | Bills 54.8% (25-23) |
+| Colts at Titans (Sun 11:00 AM) | Colts 60.8% | Colts 52.7% (24-23) |
+| Bengals at Panthers (11:00 AM) | Bengals 54.9% | Bengals 57.9% (26-24) |
+| Broncos at Raiders (2:25 PM) | Broncos 80.6% | Broncos 76.7% (28-19) |
+| Cowboys at Rams (2:25 PM) | Rams 73.7% | Rams 67.7% (28-22) |
+| Lions at Vikings (6:20 PM) | **Lions 58.7%** | **Vikings 56.3% (24-22)** |
+
+The models agree on 6 of 7 picks; split on Lions at Vikings. Act on (70%+):
+49ers, Broncos, Rams. Lean (60-70%, both agree): Colts.
+
+No pick (both), 9 games:
+- Seahawks at Eagles (Sat): Jalen Hurts (calf; blood clots) on injured reserve,
+  out for the season; Joe Milton starts.
+- Dolphins at Packers: Malik Willis (groin) still on injured reserve, not
+  activated; "see how he feels the next couple days" (Jeff Hafley via Yahoo, Dec
+  14); Kyle McCord starts if he isn't activated.
+- Browns at Giants: Deshaun Watson (knee) out for the season; Shedeur Sanders
+  starts.
+- Ravens at Steelers: Lamar Jackson (right thumb, surgery) on injured reserve,
+  earliest return Week 16 (NBC Sports, Dec 12); Jacoby Brissett starts.
+- Saints at Buccaneers: Tyler Shough (AC joint sprain) ruled out for Week 15
+  (Kellen Moore via NBC Sports, Dec 14); Spencer Rattler starts.
+- Falcons at Commanders: Michael Penix Jr. (shoulder, AC joint) on injured
+  reserve; Andy Dalton starts.
+- Jaguars at Texans: Trevor Lawrence (concussion) placed in the concussion
+  protocol after Monday's game, not cleared (SI, Dec 15); Quinn Ewers starts if
+  he isn't cleared.
+- Jets at Cardinals: starter not named; Mike LaFleur hasn't chosen between Kedon
+  Slovis and Carson Beck (back, questionable) (Athlon, Dec 8 and 14). Gardner
+  Minshew on injured reserve.
+- Patriots at Chiefs (Mon): Drake Maye (fractured right fibula) ruled out (CBS
+  Sports, Dec 14); fill-in Tommy DeVito (ribs) also in doubt (Yahoo, Dec 13).
+  Also Patrick Mahomes (left hamstring): listed questionable by CBS, expects to
+  play (Yahoo, Dec 15).
+
+Off the record: engine Seahawks 78.4%, Packers 75.9%, Browns 58.3%, Ravens 52.1%,
+Buccaneers 66.0%, Commanders 69.4%, Jaguars 63.5%, Cardinals 52.9%, Chiefs 74.4%;
+framework Seahawks 76.7%, Packers 72.4%, Browns 58.2%, Steelers 63.9%, Buccaneers
+72.3%, Commanders 57.9%, Jaguars 60.0%, Jets 56.7%, Chiefs 78.7%.
+
+QB check for the picked games (news Dec 9-15; game statuses aren't out yet):
+- Rams: Matthew Stafford is playing through a UCL sprain in his right elbow (Ian
+  Rapoport); Sean McVay: "Hasn't missed a rep" (Yahoo, Dec 14). Played Week 14;
+  not in doubt by the news. Pick stands, re-check Friday.
+- Bears: Caleb Williams (mallet finger, right hand) will play through it for the
+  rest of the season (Total Pro Sports, Dec 9; Yahoo, Dec 15). Pick stands.
+- Broncos: Bo Nix had the wind knocked out of him in Week 14 and stayed in
+  (Yahoo, Dec 14). Pick stands.
+- Colts (CHANGE): Anthony Richardson the starter for the rest of the season by
+  coaching decision (Shane Steichen via The Ringer, Dec 14). Raiders (CHANGE):
+  Fernando Mendoza the starter going forward. Vikings (SPLIT): Kirk Cousins the
+  starter by coaching decision. Picks stand.
+- 49ers and Chargers (SPLIT): no QB on the Chargers' Monday report (Chargers.com,
+  Dec 14) and no Purdy injury news in the 49ers' first-report coverage (the 49ers'
+  full table wasn't readable). Final statuses come Wednesday.
+- No injury news found, and not on CBS Sports' injury list (Dec 14): Allen, Ward,
+  Burrow, Young, Prescott, Goff.
+- DraftKings Network's Week 15 injury page failed to load.
+
+College: bowl games start today (2 today, 1 Wednesday, 3 Friday, 3 Saturday, 2
+Monday, 3 next Tuesday, per `whats_next.py`). Postseason isn't set up and needs
+the owner's go-ahead, so **no bowl picks were run or logged**; the owner was
+asked again at this check-in. No college games left to grade.
+
+PDF: `results/report_2026-12-15_A.pdf`.
+
+**For the next check-ins:** Wednesday (B): 49ers-Chargers statuses (Purdy,
+Herbert); practice reports for Lawrence, Willis, Mahomes, DeVito and the
+Cardinals' choice. Thursday (B): Thursday inactives; statuses for Saturday's
+games. Friday lock (C): Jaguars-Texans comes back only if Lawrence is cleared,
+Dolphins-Packers only if Willis is activated and confirmed, Jets-Cardinals only
+if LaFleur names a starter going forward (not an injury fill-in). Patriots-Chiefs
+stays a no-pick while Maye is out. Bears-Bills plays Saturday, so its
+QBs are settled at the Friday lock.
+
 ## College football midweek, 2026-10-13 to 10-16 (engine and framework)
 
 Engine files: `cfb_2026-10-13_picks.csv` through `cfb_2026-10-16_picks.csv`.
